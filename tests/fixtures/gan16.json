@@ -1,0 +1,1315 @@
+{
+    "provenance": {
+        "repository": "https://github.com/poliva/smartcube-web-bluetooth",
+        "revision": "2077416d6c828ec926dee424cf1bbfe4c0f25a47",
+        "path": "captures/fixture_GAN16ui_FF89_gan-gen4_2026-10-19T17-09-34.json",
+        "sha256": "f250d7625bbeb8ea007d73367f8c5f916cd0be4cd783892c2aad22acef095fa5",
+        "license": "MIT",
+        "captureDate": "2026-10-19T17:09:34.867Z",
+        "note": "Public upstream capture; not a new hardware test. Public source MAC is necessary for decryption."
+    },
+    "mac": "54:6C:50:89:FF:89",
+    "frames": [
+        {
+            "time": 4476,
+            "ciphertext": "163788D037EB2A088893BE2057C68D11BFD8BB1E"
+        },
+        {
+            "time": 4563,
+            "ciphertext": "53411818488D359672AFF5C010CE477AF5F9766F"
+        },
+        {
+            "time": 4653,
+            "ciphertext": "9320968CDF30E257467D10E93DB2F03C404D8AD5"
+        },
+        {
+            "time": 4683,
+            "ciphertext": "8959C3F9EB338885CEAB51340B1B0A5DF7F5D1BB"
+        },
+        {
+            "time": 4774,
+            "ciphertext": "861CEEFC9701B6925712983F1CB303A1AFFD7E77"
+        },
+        {
+            "time": 4894,
+            "ciphertext": "A98BE6EE547D73B80617770A352E521148D6CCD3"
+        },
+        {
+            "time": 4955,
+            "ciphertext": "728ADF509A168373F35EAA6F23A5DCBE360772FA"
+        },
+        {
+            "time": 5077,
+            "ciphertext": "4ED777D5446E2CC32CB79636CF2ADD7415AA2542"
+        },
+        {
+            "time": 5133,
+            "ciphertext": "53411818488D359672AFF5C010CE477AF5F9766F"
+        },
+        {
+            "time": 5197,
+            "ciphertext": "36DB8F11D1553EB22D5543E250682D8BB9ED9041"
+        },
+        {
+            "time": 5283,
+            "ciphertext": "C24185CEA5580B68CFEB95A6ACD17961FFAB6AB7"
+        },
+        {
+            "time": 5342,
+            "ciphertext": "C8AF61F1D428E94308F7AEA3A02D3844867F7B4C"
+        },
+        {
+            "time": 5464,
+            "ciphertext": "EB4D2279474B770499657C7B556109554A334776"
+        },
+        {
+            "time": 5553,
+            "ciphertext": "BA86B17FCE62DC54D749642DA59EF0B18FDB7649"
+        },
+        {
+            "time": 5646,
+            "ciphertext": "1266D5835290372875E609A5B40B76FDFC3D9731"
+        },
+        {
+            "time": 5735,
+            "ciphertext": "6CC5ADEDD0F8947B15E4701A8722E5497782223F"
+        },
+        {
+            "time": 5918,
+            "ciphertext": "AD147E76D66E1B39734CCE9D522BE09FDFEB3CEA"
+        },
+        {
+            "time": 5957,
+            "ciphertext": "76989AF8E5E016EF98D70D9B75AA52913579DBC2"
+        },
+        {
+            "time": 6048,
+            "ciphertext": "4252AAB7CC03D20F8240D8F7F62C5F768BCB4342"
+        },
+        {
+            "time": 6092,
+            "ciphertext": "53411818488D359672AFF5C010CE477AF5F9766F"
+        },
+        {
+            "time": 6137,
+            "ciphertext": "CED3479FD30A402C29D1C778EA7663080B1D5B0D"
+        },
+        {
+            "time": 6229,
+            "ciphertext": "DB9B670A38F486AB148D80C2B99A1592E71AE425"
+        },
+        {
+            "time": 6317,
+            "ciphertext": "883238912CA4DB361D5BD40C31465384EF2E7C3F"
+        },
+        {
+            "time": 6462,
+            "ciphertext": "26EA2D7F4A6BCE0C0253411145F388E9D30758EF"
+        },
+        {
+            "time": 6542,
+            "ciphertext": "AFF67B44394F4E67FA317BDE0D7686BAEFC5B1E7"
+        },
+        {
+            "time": 6632,
+            "ciphertext": "62CB854395B4A90DA25EA23CF72A9B5847F1DD2D"
+        },
+        {
+            "time": 6723,
+            "ciphertext": "62CB854395B4A90DA25EA23CF72A9B5847F1DD2D"
+        },
+        {
+            "time": 6813,
+            "ciphertext": "62CB854395B4A90DA25EA23CF72A9B5847F1DD2D"
+        },
+        {
+            "time": 6904,
+            "ciphertext": "62CB854395B4A90DA25EA23CF72A9B5847F1DD2D"
+        },
+        {
+            "time": 7015,
+            "ciphertext": "62CB854395B4A90DA25EA23CF72A9B5847F1DD2D"
+        },
+        {
+            "time": 7082,
+            "ciphertext": "53411818488D359672AFF5C010CE477AF5F9766F"
+        },
+        {
+            "time": 7173,
+            "ciphertext": "62CB854395B4A90DA25EA23CF72A9B5847F1DD2D"
+        },
+        {
+            "time": 7218,
+            "ciphertext": "62CB854395B4A90DA25EA23CF72A9B5847F1DD2D"
+        },
+        {
+            "time": 7311,
+            "ciphertext": "62CB854395B4A90DA25EA23CF72A9B5847F1DD2D"
+        },
+        {
+            "time": 7397,
+            "ciphertext": "62CB854395B4A90DA25EA23CF72A9B5847F1DD2D"
+        },
+        {
+            "time": 7496,
+            "ciphertext": "8805622B349601515C0B3A26AFF6A2CFFE60C86B"
+        },
+        {
+            "time": 7577,
+            "ciphertext": "C7BFA08AD808BC357C97C912270BF88250A624E7"
+        },
+        {
+            "time": 7712,
+            "ciphertext": "C5913B0AD0835094CCF1AE876D77B55D7AEDD0B2"
+        },
+        {
+            "time": 7812,
+            "ciphertext": "DA63F8B7777348DE727F3CAECF54D9ED0983373D"
+        },
+        {
+            "time": 7897,
+            "ciphertext": "0BD1FDEE5DC2E1ABF4C6187DBD0EFD015BAB4102"
+        },
+        {
+            "time": 7982,
+            "ciphertext": "F62E11516CF2BCA80AB590944025E3FB6102B541"
+        },
+        {
+            "time": 8072,
+            "ciphertext": "53411818488D359672AFF5C010CE477AF5F9766F"
+        },
+        {
+            "time": 8119,
+            "ciphertext": "52E8522BD9D9E89D850010FB0BBA4DA6713D0E8C"
+        },
+        {
+            "time": 8173,
+            "ciphertext": "23446741EAD1B5379A1B07AF70A686BC4B5E1741"
+        },
+        {
+            "time": 8342,
+            "ciphertext": "28AC2D885BD39A91084CF38B441AC0474427F87E"
+        },
+        {
+            "time": 8389,
+            "ciphertext": "F3A1FE4ABD9C264267DE01401FD5AA3182305474"
+        },
+        {
+            "time": 8523,
+            "ciphertext": "6B4E55BF53094B7474ED6D5406ED229A201EAC9B"
+        },
+        {
+            "time": 8568,
+            "ciphertext": "0C4F3221794345F1028C04B4E6FD1588843AA844"
+        },
+        {
+            "time": 8658,
+            "ciphertext": "C07493B66A799B9AB9FCDAF9BAF0DE0610150EDA"
+        },
+        {
+            "time": 8793,
+            "ciphertext": "B8C53F01CFE3D2E41AF73C39D06F758C3D249C37"
+        },
+        {
+            "time": 8883,
+            "ciphertext": "BAF47715237EA8FE5A9DE1F6426306C7D2ACBDF7"
+        },
+        {
+            "time": 8980,
+            "ciphertext": "61AA75A421671C64A0202ED929B38E4E1B896B8F"
+        },
+        {
+            "time": 9062,
+            "ciphertext": "FB0804545543213479E2E4C2C604AB0AFAD5B654"
+        },
+        {
+            "time": 9108,
+            "ciphertext": "53411818488D359672AFF5C010CE477AF5F9766F"
+        },
+        {
+            "time": 9153,
+            "ciphertext": "FC55D79512E4D17920DA5AFD226CCA0129C86999"
+        },
+        {
+            "time": 9243,
+            "ciphertext": "90DBD0A1FC3A3E38670652D6B60C99722EAFE62B"
+        },
+        {
+            "time": 9333,
+            "ciphertext": "B166FC5472E11694A8A121300FE08AEF46098C61"
+        },
+        {
+            "time": 9425,
+            "ciphertext": "BCB360A02C38A08467097632AB66DCF5B40A7CFD"
+        },
+        {
+            "time": 9758,
+            "ciphertext": "F91517BFCC83A217AF280DE9AA3BCF9913185387"
+        },
+        {
+            "time": 9758,
+            "ciphertext": "80D31293EB7A48ED16DABE42CBF4F65A877B3349"
+        },
+        {
+            "time": 9758,
+            "ciphertext": "06230DCCED9B878B54E58616A41BB0B89E71C739"
+        },
+        {
+            "time": 9827,
+            "ciphertext": "4A746487924CB43A74FFB0E5F43319A54AE734FC"
+        },
+        {
+            "time": 9917,
+            "ciphertext": "92753FE64E32483662D048A55B65C3A549FBB185"
+        },
+        {
+            "time": 10007,
+            "ciphertext": "4B5CDA9F28AB465105287BF7DB4651BBE5E6B113"
+        },
+        {
+            "time": 10097,
+            "ciphertext": "53411818488D359672AFF5C010CE477AF5F9766F"
+        },
+        {
+            "time": 10142,
+            "ciphertext": "45F4E90E56F4D0831E0A1F6E278596958331291A"
+        },
+        {
+            "time": 10233,
+            "ciphertext": "9132051DE231612153BB1262A94F306723ADED65"
+        },
+        {
+            "time": 10323,
+            "ciphertext": "5C6E2D92A60B12A146A91DE8112555547949122F"
+        },
+        {
+            "time": 10413,
+            "ciphertext": "808312D6F977F6CDA2C3ECCC425215637728FFA4"
+        },
+        {
+            "time": 10502,
+            "ciphertext": "8BDD4160D775C8C266000A1F527DA56653139284"
+        },
+        {
+            "time": 10593,
+            "ciphertext": "928FD45E4E71D3B3F0A78BB0B614B5C582976980"
+        },
+        {
+            "time": 10728,
+            "ciphertext": "0E3E23E163B53D270CD5DD1D8248234C12894C6D"
+        },
+        {
+            "time": 10817,
+            "ciphertext": "53BED61248366EB6D7AFA56071A1C5C1133A09CE"
+        },
+        {
+            "time": 10907,
+            "ciphertext": "540827D595C52B0D4C65F625EA7D2A40D97AA81F"
+        },
+        {
+            "time": 10998,
+            "ciphertext": "B57C0503A5A8FA498B44B8239E9E61201CD76C81"
+        },
+        {
+            "time": 11089,
+            "ciphertext": "53411818488D359672AFF5C010CE477AF5F9766F"
+        },
+        {
+            "time": 11133,
+            "ciphertext": "869A3496CB9FAFEC291E29E4BA14B560AB1618F2"
+        },
+        {
+            "time": 11177,
+            "ciphertext": "2917C75AA306F3CB4981110FEF5542231500ADB2"
+        },
+        {
+            "time": 11267,
+            "ciphertext": "44F2F2EDE96662A5F369A4C6C093957FB2A1AAE7"
+        },
+        {
+            "time": 11402,
+            "ciphertext": "ED5190EF880B1AB5B36FD27C095E75A0586415F1"
+        },
+        {
+            "time": 11494,
+            "ciphertext": "3313EEE8B6DD9D71E2F199B4174CF786D533DF80"
+        },
+        {
+            "time": 11628,
+            "ciphertext": "0AFAAA0DE39BC24B01D52D9007D9CA255468226C"
+        },
+        {
+            "time": 11673,
+            "ciphertext": "5BBB2487CD6AE24E597F1374FB23B38388B73214"
+        },
+        {
+            "time": 11763,
+            "ciphertext": "11ED240A35DF6D4F7134899BF55DBDD2C2958B58"
+        },
+        {
+            "time": 11853,
+            "ciphertext": "18292E8584A68FD596DF18E369B1A94B0B415764"
+        },
+        {
+            "time": 11989,
+            "ciphertext": "CC2C756FE9014BEE976F618B48DC24A97592F6B5"
+        },
+        {
+            "time": 12081,
+            "ciphertext": "CE8017ED644E4E86BAFEE7C40F3D7598EDE758ED"
+        },
+        {
+            "time": 12122,
+            "ciphertext": "53411818488D359672AFF5C010CE477AF5F9766F"
+        },
+        {
+            "time": 12213,
+            "ciphertext": "32593288B3F760B24785C8F253910B96A074879A"
+        },
+        {
+            "time": 12257,
+            "ciphertext": "437F2431C1F2080FF92B01E9D2F74A7492BD1306"
+        },
+        {
+            "time": 12347,
+            "ciphertext": "298EF877BC486EC5D81EB8004E0B56E3086AF559"
+        },
+        {
+            "time": 12483,
+            "ciphertext": "BD5FC390EF0D1374F15A71B8F8F38EA59893E961"
+        },
+        {
+            "time": 12574,
+            "ciphertext": "DEB5C2CDE92ECD1122305703607AAF560C58C951"
+        },
+        {
+            "time": 12575,
+            "ciphertext": "F03D0B3F8B110A8EF2C9A7E5A8B77576E812BBE9"
+        },
+        {
+            "time": 12618,
+            "ciphertext": "1BCEB7A4B6914832F0BDCB6BFF8EF970EF6451A1"
+        },
+        {
+            "time": 12620,
+            "ciphertext": "A6E25D1E19D425336A4A920D9F8D4F0F7A17C4D9"
+        },
+        {
+            "time": 12663,
+            "ciphertext": "3392C6D57F3CAAD102A18EAD0BC4F4315F837A80"
+        },
+        {
+            "time": 12664,
+            "ciphertext": "184C8CCB34F25250605EA990245232E2C41AF5A7"
+        },
+        {
+            "time": 12708,
+            "ciphertext": "7EABC1254410236F285D90CA2B3977325EF84455"
+        },
+        {
+            "time": 12709,
+            "ciphertext": "EF7D3B8404D5EA23E0D819E45E66886803B7B733"
+        },
+        {
+            "time": 12753,
+            "ciphertext": "5A56F34B125305841D42EA8A9DC7FEC1277F260D"
+        },
+        {
+            "time": 12754,
+            "ciphertext": "1C906633A7C10AEFDD85E506B94EA3775AB70333"
+        },
+        {
+            "time": 12845,
+            "ciphertext": "2007E7D77A3FD080A32B50BB0A88E00ABAB40723"
+        },
+        {
+            "time": 12935,
+            "ciphertext": "26ADD2B0B40D6BF0CED374C916C64BE9E7EA9ACD"
+        },
+        {
+            "time": 13024,
+            "ciphertext": "FF15A5EF70EAAD2EC69CE23A4B61F3A5C17EAFD6"
+        },
+        {
+            "time": 13068,
+            "ciphertext": "53411818488D359672AFF5C010CE477AF5F9766F"
+        },
+        {
+            "time": 13159,
+            "ciphertext": "39CE77A4980F9AA5DB6561514A3116F37B84D147"
+        },
+        {
+            "time": 13248,
+            "ciphertext": "725DED8D06F3FEFFBC713E23F1ACCBF43DA88453"
+        },
+        {
+            "time": 13338,
+            "ciphertext": "CA5BE1DB472EAD3FB215990C2824D30EB400A374"
+        },
+        {
+            "time": 13428,
+            "ciphertext": "7655ABD88F45A552973C79EC7EBD56E38650A219"
+        },
+        {
+            "time": 13519,
+            "ciphertext": "113EAED2B115E74C8F41E3A5DF611B6AE45FFA98"
+        },
+        {
+            "time": 13608,
+            "ciphertext": "D759B28BCD5D78263A6310821DFE1D9539985B6F"
+        },
+        {
+            "time": 13698,
+            "ciphertext": "00ED900E4038FCCB8E3F903B4CB064B7B640C29F"
+        },
+        {
+            "time": 13883,
+            "ciphertext": "A1E3B735630689DC3A8534BB38497518614E4F8A"
+        },
+        {
+            "time": 13925,
+            "ciphertext": "FE712E6BF884CD5F09D654520538264B8BB0D023"
+        },
+        {
+            "time": 13969,
+            "ciphertext": "F03D0B3F8B110A8EF2C9A7E5A8B77576E812BBE9"
+        },
+        {
+            "time": 13969,
+            "ciphertext": "1BCEB7A4B6914832F0BDCB6BFF8EF970EF6451A1"
+        },
+        {
+            "time": 14012,
+            "ciphertext": "A6E25D1E19D425336A4A920D9F8D4F0F7A17C4D9"
+        },
+        {
+            "time": 14014,
+            "ciphertext": "3392C6D57F3CAAD102A18EAD0BC4F4315F837A80"
+        },
+        {
+            "time": 14058,
+            "ciphertext": "184C8CCB34F25250605EA990245232E2C41AF5A7"
+        },
+        {
+            "time": 14065,
+            "ciphertext": "7EABC1254410236F285D90CA2B3977325EF84455"
+        },
+        {
+            "time": 14103,
+            "ciphertext": "EF7D3B8404D5EA23E0D819E45E66886803B7B733"
+        },
+        {
+            "time": 14103,
+            "ciphertext": "BCAE2808965C30A18383BE2A4A65D8A23BC042B5"
+        },
+        {
+            "time": 14240,
+            "ciphertext": "53411818488D359672AFF5C010CE477AF5F9766F"
+        },
+        {
+            "time": 14241,
+            "ciphertext": "1DC698DCF1BDCA930F16F6D58B22FCF018753192"
+        },
+        {
+            "time": 14242,
+            "ciphertext": "081D976D1E4E91D9F31DF6F934FD79E37774CB33"
+        },
+        {
+            "time": 14284,
+            "ciphertext": "B8FA9C86A25CEC7A8D386BE53399895D875AA6F5"
+        },
+        {
+            "time": 14462,
+            "ciphertext": "4F8E6F895A534662F999AFE36678F9CFE71379B4"
+        },
+        {
+            "time": 14508,
+            "ciphertext": "88308EECAA8EC5A22687B26EA72F6E7C3883DAF1"
+        },
+        {
+            "time": 14601,
+            "ciphertext": "96B669B4C7C0F49A819AF72862859FCDD439131A"
+        },
+        {
+            "time": 14691,
+            "ciphertext": "EB3CDAEE0E7D7D43EC23553C9EE644723B4F528E"
+        },
+        {
+            "time": 14777,
+            "ciphertext": "730BA025A602070848FAA19B05EF73C5654449AA"
+        },
+        {
+            "time": 14869,
+            "ciphertext": "DFDD590822C8FA80CABCD82C5FD73AEE1242E1A8"
+        },
+        {
+            "time": 15002,
+            "ciphertext": "67C5106BF5097AB0E133E55D94CB3F55B6AFF120"
+        },
+        {
+            "time": 15093,
+            "ciphertext": "9FCA9BDFC8F178F650492FC31E45F7E0CD353DA5"
+        },
+        {
+            "time": 15138,
+            "ciphertext": "53411818488D359672AFF5C010CE477AF5F9766F"
+        },
+        {
+            "time": 15184,
+            "ciphertext": "BD2FC5AF0ADB615856C9D0DF2CC8E6B9509AB952"
+        },
+        {
+            "time": 15272,
+            "ciphertext": "D80864F8FD31342B5AE2224992BB65A4C0F9F47C"
+        },
+        {
+            "time": 15362,
+            "ciphertext": "FB04B97270E8DB07B4B3ABCC2E37B2EE3432208A"
+        },
+        {
+            "time": 15453,
+            "ciphertext": "BACCDB32B42C3EA3E203A41096F3701136522CAA"
+        },
+        {
+            "time": 15543,
+            "ciphertext": "4BBA551D2259D5D7546C77F2A06DBBFA67D6EF3E"
+        },
+        {
+            "time": 15678,
+            "ciphertext": "E33046F68A89BC0467CFBA7D1467D72EAADBCCB4"
+        },
+        {
+            "time": 15769,
+            "ciphertext": "FCE8EAB3B757F6BDFD061FF8B3BB9309C864D118"
+        },
+        {
+            "time": 15822,
+            "ciphertext": "53411818488D359672AFF5C010CE477AF5F9766F"
+        },
+        {
+            "time": 15903,
+            "ciphertext": "1C15CF6E2B96252323B0C9CB3D4258243E2433B8"
+        },
+        {
+            "time": 15948,
+            "ciphertext": "5D664536C998BF6BF43B2CAD4026D7D5BD01C5A7"
+        },
+        {
+            "time": 16038,
+            "ciphertext": "013497CBA6AF3458EFFB7C1F81792E2368F01BB6"
+        },
+        {
+            "time": 16087,
+            "ciphertext": "53411818488D359672AFF5C010CE477AF5F9766F"
+        },
+        {
+            "time": 16128,
+            "ciphertext": "7283A48AFA766C454FAA05D0F61415285BE10B6F"
+        },
+        {
+            "time": 16263,
+            "ciphertext": "A754D36F743D69AA8759713506AAB151CAD5C90B"
+        },
+        {
+            "time": 16353,
+            "ciphertext": "453C41670EF7A697BB53FCC454C6D546409ED9CF"
+        },
+        {
+            "time": 16448,
+            "ciphertext": "C48B3B018F6BCFE41A8940BF25A1BACE1B74848D"
+        },
+        {
+            "time": 16533,
+            "ciphertext": "7FCD0828E40FCDAFB8E44C808413D08CD2C47619"
+        },
+        {
+            "time": 16623,
+            "ciphertext": "074E91865FAB149362D6F70F55EEF9597D9452B1"
+        },
+        {
+            "time": 16713,
+            "ciphertext": "AB62DFF724A13315414AD6BBCBF4938E1DC08E4F"
+        },
+        {
+            "time": 16893,
+            "ciphertext": "AD900239C8375B8EFB8D0359FB0112C28B9AC221"
+        },
+        {
+            "time": 16938,
+            "ciphertext": "E6374413150EA1AB6CA1A8995D06825EF06D5EC9"
+        },
+        {
+            "time": 17028,
+            "ciphertext": "AAFAD6A69E32DA06D124C6DB408E631F604DE57D"
+        },
+        {
+            "time": 17073,
+            "ciphertext": "53411818488D359672AFF5C010CE477AF5F9766F"
+        },
+        {
+            "time": 17132,
+            "ciphertext": "6959D31AB9AC8EEFF05E9054C2A296E19796B8FE"
+        },
+        {
+            "time": 17208,
+            "ciphertext": "48A86D69587F64E82C121E4A523D97F30A9D714D"
+        },
+        {
+            "time": 17300,
+            "ciphertext": "C6AB1A08D26C6E648BF01816B3164279BE9C10C8"
+        },
+        {
+            "time": 17343,
+            "ciphertext": "53411818488D359672AFF5C010CE477AF5F9766F"
+        },
+        {
+            "time": 17432,
+            "ciphertext": "F78641FE6C26027DE62D31164F498BECF2725784"
+        },
+        {
+            "time": 17525,
+            "ciphertext": "30E7CB444A843C27D247371D9AACAB37E976E4D4"
+        },
+        {
+            "time": 17613,
+            "ciphertext": "C9BDE0880F1A006203981915267C17AEABE4C49C"
+        },
+        {
+            "time": 17702,
+            "ciphertext": "A3059B97550C97314602811FA54258004952A7A7"
+        },
+        {
+            "time": 17793,
+            "ciphertext": "260A378BC83C5D385D20BE157784402917E03A40"
+        },
+        {
+            "time": 17884,
+            "ciphertext": "A57F5A8C8643FAD9AFBC1E18309F85FADABFE8F5"
+        },
+        {
+            "time": 17973,
+            "ciphertext": "FA7BDA72D9C4FC40AF3F33D7E5C468293ADEE3A3"
+        },
+        {
+            "time": 18063,
+            "ciphertext": "53411818488D359672AFF5C010CE477AF5F9766F"
+        },
+        {
+            "time": 18152,
+            "ciphertext": "8C058ABDFADEBF122024A62B98EC2EAD854E10FC"
+        },
+        {
+            "time": 18197,
+            "ciphertext": "29606692669FAA6475CD370E1AC3D90153BCD984"
+        },
+        {
+            "time": 18287,
+            "ciphertext": "AFD1EF95712887D6E1447374B50BDD6885610D1A"
+        },
+        {
+            "time": 18377,
+            "ciphertext": "45DA0E07096DED783DC9F13B3BE4C0C90D4F3935"
+        },
+        {
+            "time": 18468,
+            "ciphertext": "2B192942E494B5FC10825F94C5BAA102A8ECF92E"
+        },
+        {
+            "time": 18557,
+            "ciphertext": "CFB393466F564F8EB9DCE5EBC72B965DD798C38C"
+        },
+        {
+            "time": 18693,
+            "ciphertext": "93C4A5CD73CB7C45C990DAC78473AD6DD9C1C350"
+        },
+        {
+            "time": 18783,
+            "ciphertext": "3775025BDDC5AF03911CEA6DEA38E1CEBD0723DC"
+        },
+        {
+            "time": 18886,
+            "ciphertext": "482B312C3FEBBD49EE3DAFF5B1983C0EA6677598"
+        },
+        {
+            "time": 18919,
+            "ciphertext": "7C741B5B73F37291ECF656238D05898E7F275E9E"
+        },
+        {
+            "time": 18963,
+            "ciphertext": "717B0017BE56371F1A0510165E0F8EFF0A23D0B9"
+        },
+        {
+            "time": 19053,
+            "ciphertext": "478114803A6130969135DEB39EC2F04663CDDFD3"
+        },
+        {
+            "time": 19100,
+            "ciphertext": "53411818488D359672AFF5C010CE477AF5F9766F"
+        },
+        {
+            "time": 19143,
+            "ciphertext": "BF47C42AC3AA47CA54C3B3FF9B6DA09C67699243"
+        },
+        {
+            "time": 19278,
+            "ciphertext": "34DB7B382BCE4E1C089F3AFA009AA6D33699DDE4"
+        },
+        {
+            "time": 19369,
+            "ciphertext": "2CB67F63A8DF6F7F6C7F9670C0CBF426DADA6006"
+        },
+        {
+            "time": 19462,
+            "ciphertext": "35E50160DFACE2B32114D4FDBCA07A2F4A2B0C9A"
+        },
+        {
+            "time": 19548,
+            "ciphertext": "E2419C9787140C2B49D7623966092BD6D956B6DE"
+        },
+        {
+            "time": 19638,
+            "ciphertext": "CA39EC8D66B7F177D99E6F6D452C36B5CEE6229F"
+        },
+        {
+            "time": 19728,
+            "ciphertext": "0BFCAAFFB65A53146953ED2EB8994A19A4048DD6"
+        },
+        {
+            "time": 19818,
+            "ciphertext": "6A1550EA87F5AB60C0497F43C32EDC2B4F0ECC27"
+        },
+        {
+            "time": 19953,
+            "ciphertext": "C32C88B6BEE4545F87D87CC1AD953E2E8298DFD2"
+        },
+        {
+            "time": 20045,
+            "ciphertext": "7D194F9F390693CC19A5C8439D0645E932BDA70F"
+        },
+        {
+            "time": 20089,
+            "ciphertext": "53411818488D359672AFF5C010CE477AF5F9766F"
+        },
+        {
+            "time": 20179,
+            "ciphertext": "FCD3E9AB2103DB25B1C028CD10D0E5AB49DC41A5"
+        },
+        {
+            "time": 20225,
+            "ciphertext": "AB8864AC90FD2677CD16FFB18D168E415DD9F647"
+        },
+        {
+            "time": 20269,
+            "ciphertext": "7C741B5B73F37291ECF656238D05898E7F275E9E"
+        },
+        {
+            "time": 20313,
+            "ciphertext": "063435BECDFA3B9B906C6410406B62D322623BD8"
+        },
+        {
+            "time": 20403,
+            "ciphertext": "F542A5A61A67B4BF9A1F60DDB2AE9C9AE69D1B24"
+        },
+        {
+            "time": 20537,
+            "ciphertext": "178AB37BEF5BAFDA4CC33D189AB4749CC2621D1E"
+        },
+        {
+            "time": 20627,
+            "ciphertext": "132D2210E4DDCEC3234A0928F1DB51F9F60DD45C"
+        },
+        {
+            "time": 20770,
+            "ciphertext": "FA51BA829C028339C4F1DA9B418D2C7232C07A6B"
+        },
+        {
+            "time": 20848,
+            "ciphertext": "62F34A47748346B0A07652FB9CFC5C851B22F95B"
+        },
+        {
+            "time": 20918,
+            "ciphertext": "D9B865CBB3DC3049647568ED696FA3C358EFFFFD"
+        },
+        {
+            "time": 21032,
+            "ciphertext": "790A2015849AC3CBA3253499AA6CE0E701DFD489"
+        },
+        {
+            "time": 21078,
+            "ciphertext": "53411818488D359672AFF5C010CE477AF5F9766F"
+        },
+        {
+            "time": 21123,
+            "ciphertext": "CC1AE670DD0A7CE6D8D31493539F6AF99926ACF9"
+        },
+        {
+            "time": 21213,
+            "ciphertext": "F772C4216582CB1BCDF404A495F6DA20FE9955C3"
+        },
+        {
+            "time": 21304,
+            "ciphertext": "F6A1FA9F6D217EE7C15526C42FF6E2EA8463663B"
+        },
+        {
+            "time": 21393,
+            "ciphertext": "E826BE78059CCDBDC54B6091E02F0B12CBB82E39"
+        },
+        {
+            "time": 21483,
+            "ciphertext": "9F9199298C5F58F186DB386A196ED3CC46960FE2"
+        },
+        {
+            "time": 21574,
+            "ciphertext": "AD92BC6AFE7635ED4CBA5947CC02A95A6F710ED2"
+        },
+        {
+            "time": 21666,
+            "ciphertext": "17B7D83282FEB646C0A65DAE8B19A0F5D357875B"
+        },
+        {
+            "time": 21842,
+            "ciphertext": "D0BC2B5D03B9F07646BE0263B76CDC638423914E"
+        },
+        {
+            "time": 21889,
+            "ciphertext": "A89E5F9312C6678A13149E359E114309B00581D2"
+        },
+        {
+            "time": 21983,
+            "ciphertext": "A0CB7A4409B7A23A665D57B09C488A3D7B77CC79"
+        },
+        {
+            "time": 22068,
+            "ciphertext": "9CCA77B646AAFFD5EC0E49650720706ADEE305E1"
+        },
+        {
+            "time": 22114,
+            "ciphertext": "53411818488D359672AFF5C010CE477AF5F9766F"
+        },
+        {
+            "time": 22159,
+            "ciphertext": "A5384999CEDEEFF9F015AF43E3A2049C69F6176D"
+        },
+        {
+            "time": 22249,
+            "ciphertext": "7E35A7E81CE91A2E024CCB2616CE4C2C1431CCEB"
+        },
+        {
+            "time": 22384,
+            "ciphertext": "55A1912CD8F7132C27191F6CE48C944DD09A793A"
+        },
+        {
+            "time": 22474,
+            "ciphertext": "CD7E806D7924D145C784B17CF5A0589627324956"
+        },
+        {
+            "time": 22476,
+            "ciphertext": "273DBCC8522793707AC20BC884B90B0D4B316DE8"
+        },
+        {
+            "time": 22563,
+            "ciphertext": "882A2C0EC618009C1BE0AB1F2C44A0FC6ED89512"
+        },
+        {
+            "time": 22654,
+            "ciphertext": "AEFF25F8BFDBD5C4EC44E2C798F4560C4CF4775A"
+        },
+        {
+            "time": 22748,
+            "ciphertext": "E76A100D28A516742931A50A36E7A9E2B82685B5"
+        },
+        {
+            "time": 22787,
+            "ciphertext": "55450FFBCEB9CB2396D8509B47BE7E72C06CECE6"
+        },
+        {
+            "time": 22833,
+            "ciphertext": "31766C77BFA932F543066EFE7D5B32BE695C465E"
+        },
+        {
+            "time": 22968,
+            "ciphertext": "EC4D7E2E70065AD0371DCE5FC3DC03F360988CEB"
+        },
+        {
+            "time": 23058,
+            "ciphertext": "8A5B7C9F2959DC98467BF20B81B23A440A5CF734"
+        },
+        {
+            "time": 23107,
+            "ciphertext": "739493DCE490E8542C5F910138B379EE5A1D1C28"
+        },
+        {
+            "time": 23149,
+            "ciphertext": "574882D01D8CB37DC5876AA41A5BDAC1425A8CB5"
+        },
+        {
+            "time": 23238,
+            "ciphertext": "BEE2CC631FB45CA1F57D426E8B2836DE8716E73B"
+        },
+        {
+            "time": 23330,
+            "ciphertext": "4428D265E4B2845B9FF1A4D179F7EB746DF44D0B"
+        },
+        {
+            "time": 23372,
+            "ciphertext": "2C0827E72A909FAEB0D3A229ACCABD9A64F3681D"
+        },
+        {
+            "time": 23418,
+            "ciphertext": "EA07F785C77BC718ED0BEF4823AB195E8AF9C44F"
+        },
+        {
+            "time": 23613,
+            "ciphertext": "F865345B020CD5F6E507CFBB10815D752B04DCAB"
+        },
+        {
+            "time": 23645,
+            "ciphertext": "418B97054B442965A3E20C7114B7B796E6C81759"
+        },
+        {
+            "time": 23689,
+            "ciphertext": "9E93690E9F8CE72AC0C90E223EAB3820970AF247"
+        },
+        {
+            "time": 23732,
+            "ciphertext": "DDF530221ACA0718D3BB3F57FF7B41F67D0C3816"
+        },
+        {
+            "time": 23822,
+            "ciphertext": "21B2685596E04373F618728BFFF436E9FE17C94E"
+        },
+        {
+            "time": 23913,
+            "ciphertext": "8715AD42ED5BFCF92CB0E7F7D607122F7D837BBF"
+        },
+        {
+            "time": 24004,
+            "ciphertext": "F9F2995F1DE6180EE1BF8FB055C08FC6376E1AA6"
+        },
+        {
+            "time": 24092,
+            "ciphertext": "ECEA9AF51654B14CAA548FB5F59046F8F608777E"
+        },
+        {
+            "time": 24139,
+            "ciphertext": "0A004204CF8E17AFD78428CD7805249DC4052FEF"
+        },
+        {
+            "time": 24227,
+            "ciphertext": "EAF461C797F05CAB50BCD1540CBA37C8F186A651"
+        },
+        {
+            "time": 24318,
+            "ciphertext": "E79A39EC3ADD1F4E4F712C3E9B5DDA4DFBAB8F39"
+        },
+        {
+            "time": 24408,
+            "ciphertext": "6D95D5EA1AFC73591EFB406352327227B463FA31"
+        },
+        {
+            "time": 24498,
+            "ciphertext": "2BF77F8B55D1176EC5B3AEF8618CCA7E00EB0C46"
+        },
+        {
+            "time": 24589,
+            "ciphertext": "BD13440B7CB331558E949E4F6EAA7644B896EF73"
+        },
+        {
+            "time": 24678,
+            "ciphertext": "69046AC24A3963A74160355E863EB17AD397AADC"
+        },
+        {
+            "time": 24814,
+            "ciphertext": "D389BDDF736439302E555221123E22028D766679"
+        },
+        {
+            "time": 24903,
+            "ciphertext": "0BBA2A5DC7C1C6D88C4496184915112942CE0447"
+        },
+        {
+            "time": 24948,
+            "ciphertext": "ECBCFFA1DB130C77DFB8952FC72B1912B4A6F5D1"
+        },
+        {
+            "time": 25037,
+            "ciphertext": "DF095CB875FD8A9EECDB649F9595DF686426B672"
+        },
+        {
+            "time": 25086,
+            "ciphertext": "5F215373B9406E323C7710ABAE9A066981179B55"
+        },
+        {
+            "time": 25127,
+            "ciphertext": "59CE85B302D6A62FF872F00351CB8A03FA026AA4"
+        },
+        {
+            "time": 25173,
+            "ciphertext": "8CAF4F8B966922231BADDA99908CA55B49D43442"
+        },
+        {
+            "time": 25264,
+            "ciphertext": "C5A5E45EA0DC8A5E82A235EA48F222009EE9882F"
+        },
+        {
+            "time": 25308,
+            "ciphertext": "2222C9A13D9CC3A26855D633C44E572D75D7413B"
+        },
+        {
+            "time": 25400,
+            "ciphertext": "3B02A08A97D867F0E4C3AA3B534EDEB413C29616"
+        },
+        {
+            "time": 25488,
+            "ciphertext": "01232DCDB0D972B8A4317EF9594BAE976B57792B"
+        },
+        {
+            "time": 25577,
+            "ciphertext": "1C8E545A937A1D61F0E12FF45C72627C7C391C1B"
+        },
+        {
+            "time": 25669,
+            "ciphertext": "4C5A3C88FA891505D94F68F89052A9347312699A"
+        },
+        {
+            "time": 25759,
+            "ciphertext": "131E8B736C6162ACC48398310AFB4F57DB728D11"
+        },
+        {
+            "time": 25853,
+            "ciphertext": "D2A790DEC6F6657A7ED77F1F8FF3814DC5EF1674"
+        },
+        {
+            "time": 26028,
+            "ciphertext": "45BF4BD5B7403DAC190DD0F3B447F56723B5713F"
+        },
+        {
+            "time": 26072,
+            "ciphertext": "AF5B9461FC4825B3234ADA59F1AD2831C881EE6C"
+        },
+        {
+            "time": 26118,
+            "ciphertext": "2C1225825BE97B6A3E6DB5E6D362968CF5120513"
+        },
+        {
+            "time": 26163,
+            "ciphertext": "07216069FBBA264FCE95D19033DBF8BAE06BB1A3"
+        },
+        {
+            "time": 26256,
+            "ciphertext": "F6DE96C97E703A9C6BA74E054D4F88DCC5EBD482"
+        },
+        {
+            "time": 26344,
+            "ciphertext": "8F45C10CFCE91C08D72A8BA5429DCE07550763D1"
+        },
+        {
+            "time": 26479,
+            "ciphertext": "9092386FEA9E9C2BFD2F941532A6AAD2E3C81C08"
+        },
+        {
+            "time": 26482,
+            "ciphertext": "34E033CCF092387DF45ABF15DFC6A6B91CE8A78D"
+        },
+        {
+            "time": 26567,
+            "ciphertext": "3B658B84BB12A7C5A93D491FAEB591C0550908E9"
+        },
+        {
+            "time": 26659,
+            "ciphertext": "75E89E8AE67E424D3C2641784BE1AEA4D4353D63"
+        },
+        {
+            "time": 26748,
+            "ciphertext": "E8FE2DA664CDA572793C5C9D82D4EA58BE865DB7"
+        },
+        {
+            "time": 26839,
+            "ciphertext": "82DBD12E0E5866ECD8B42BA64C271C8454ADA25D"
+        },
+        {
+            "time": 26884,
+            "ciphertext": "52CC99E8830EE884D9A2377738E512C408DE9C14"
+        },
+        {
+            "time": 26929,
+            "ciphertext": "49D9ECF900283465A16C961BD5E08B07BCA15A95"
+        },
+        {
+            "time": 27064,
+            "ciphertext": "78CC271C3A87B8828EE4F70EB40C30C9E91BB0FB"
+        },
+        {
+            "time": 27108,
+            "ciphertext": "204CE6A79034A5DBD9AEBAA839DA3C35ED5658A4"
+        },
+        {
+            "time": 27155,
+            "ciphertext": "0DE59788F1E152D043709DD801DDB72FD7F4FE67"
+        },
+        {
+            "time": 27246,
+            "ciphertext": "A0B1BFC02B3BD74A99510941AED5B0A36FBBAF0D"
+        },
+        {
+            "time": 27339,
+            "ciphertext": "F7A1D4E188A95125FD8BE1C3470BC30C8BD0E061"
+        },
+        {
+            "time": 27423,
+            "ciphertext": "057C6D5CE991C2432CFAF6970E52E4E2AA8B2982"
+        },
+        {
+            "time": 27512,
+            "ciphertext": "58C020B54E468EFA9354B32224D15212B8882C1A"
+        },
+        {
+            "time": 27603,
+            "ciphertext": "EA2926F1D5349006EB214445B20DA3E179BC6488"
+        },
+        {
+            "time": 27693,
+            "ciphertext": "173B528E53F3983001316D160BBA3C26F533B0A4"
+        },
+        {
+            "time": 27830,
+            "ciphertext": "ECAD8815540380D34FAA5FA1A66B2C0695A57461"
+        },
+        {
+            "time": 27920,
+            "ciphertext": "96AE8CDDF04AA3FDE30A210B6A9512174FAE48F7"
+        },
+        {
+            "time": 28009,
+            "ciphertext": "9D5766E64BA9551747CF8833BA64E4B6D86700AD"
+        },
+        {
+            "time": 28098,
+            "ciphertext": "204CE6A79034A5DBD9AEBAA839DA3C35ED5658A4"
+        },
+        {
+            "time": 28188,
+            "ciphertext": "5A11A9934EBC80A74A537CB0ABEDF5A0176DCB6F"
+        },
+        {
+            "time": 28198,
+            "ciphertext": "E0C1ED10F7E26C158507DD82F3D8D84B4A18B740"
+        },
+        {
+            "time": 28277,
+            "ciphertext": "C0E64BD33F5229D32EA59F6F94F6CEE5E4F26B0A"
+        },
+        {
+            "time": 28370,
+            "ciphertext": "4BF34BEEB4DA51742B366C5FB9B8B3382B822863"
+        },
+        {
+            "time": 28502,
+            "ciphertext": "DBEC199E68A402A885BE7F1BD9861BE7D31F2BBB"
+        },
+        {
+            "time": 28593,
+            "ciphertext": "DD54920DE723F2F112676806B3EFB1938B6840D4"
+        },
+        {
+            "time": 28688,
+            "ciphertext": "C6FE3FCB94E013F65EEE39405A38ADA09767DC0A"
+        },
+        {
+            "time": 28820,
+            "ciphertext": "58DA1F173EF265D04C74D08C27F9C242355D6D70"
+        },
+        {
+            "time": 28862,
+            "ciphertext": "0492725ACF8D4B888C39688DD5DD9F592851BAFF"
+        },
+        {
+            "time": 28952,
+            "ciphertext": "0225198380CDB941F017A612E406DDEF17FE212C"
+        },
+        {
+            "time": 29093,
+            "ciphertext": "19EF0C767E82F0F47CB2F671FE31203A9AFE69AA"
+        },
+        {
+            "time": 29137,
+            "ciphertext": "204CE6A79034A5DBD9AEBAA839DA3C35ED5658A4"
+        },
+        {
+            "time": 29177,
+            "ciphertext": "AFAF4C373C67C075A6B1C7AE6EB73476560624E6"
+        },
+        {
+            "time": 29277,
+            "ciphertext": "DCBF2E49A579F4ADD9C89DCCBD8D686147D684B5"
+        },
+        {
+            "time": 29359,
+            "ciphertext": "87FD232D65E4148CC906DC443125260B2BBFD879"
+        },
+        {
+            "time": 29447,
+            "ciphertext": "5B7491F86D73FBCF667861ACDF781D34AD73550D"
+        },
+        {
+            "time": 29538,
+            "ciphertext": "1F76EE6BABCD9BF24FD52AAA0595C7DAF7ADFABC"
+        },
+        {
+            "time": 29673,
+            "ciphertext": "9857127789DA7A8747369C03647F7DDFC91A3B89"
+        },
+        {
+            "time": 29762,
+            "ciphertext": "C0410850FB996953206A1CEBDC4D4016AB8C05CA"
+        },
+        {
+            "time": 29897,
+            "ciphertext": "E8CAC414AE41932BA31E1E777665EE106DDD85A9"
+        },
+        {
+            "time": 29942,
+            "ciphertext": "E7786E1C2F4F46ACE8370F20C9873EF68632DF98"
+        },
+        {
+            "time": 30034,
+            "ciphertext": "C39D7630E8DE83F966BD38BC0A5DC6CBFC83F89F"
+        },
+        {
+            "time": 30092,
+            "ciphertext": "204CE6A79034A5DBD9AEBAA839DA3C35ED5658A4"
+        },
+        {
+            "time": 30207,
+            "ciphertext": "ECAD2FB3685700F9E559E075A4FD7D26D2EE98F6"
+        },
+        {
+            "time": 30257,
+            "ciphertext": "B1465E72A1094B4C2CC1047F770E0E0AE4DD92FD"
+        },
+        {
+            "time": 30347,
+            "ciphertext": "15B7A8CD25F39A451119DFF7ABFDF95E0542C8F9"
+        },
+        {
+            "time": 30437,
+            "ciphertext": "21A5B30E5D7E856B57C2754BCC29400F80A8E078"
+        },
+        {
+            "time": 30528,
+            "ciphertext": "21A5B30E5D7E856B57C2754BCC29400F80A8E078"
+        },
+        {
+            "time": 30617,
+            "ciphertext": "21A5B30E5D7E856B57C2754BCC29400F80A8E078"
+        },
+        {
+            "time": 30754,
+            "ciphertext": "8FEA1FCFA1DA708249D11F87162FE7A119CF0A4A"
+        },
+        {
+            "time": 30799,
+            "ciphertext": "CD6556DBA7CC8EA7CE973843996F1821665DBD14"
+        }
+    ],
+    "expectedMoves": ["U", "U'", "U'", "U", "R", "R'", "R'", "R"]
+}

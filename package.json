@@ -1,0 +1,83 @@
+{
+    "name": "gan-sdk",
+    "version": "0.0.0",
+    "private": true,
+    "description": "TypeScript SDK for GAN smart cubes, robots and timers",
+    "type": "module",
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.js",
+            "default": "./dist/index.js"
+        },
+        "./cube": {
+            "types": "./dist/cube/index.d.ts",
+            "import": "./dist/cube/index.js",
+            "default": "./dist/cube/index.js"
+        },
+        "./transport": {
+            "types": "./dist/transport/index.d.ts",
+            "import": "./dist/transport/index.js",
+            "default": "./dist/transport/index.js"
+        },
+        "./transport/web": {
+            "types": "./dist/transport/web.d.ts",
+            "import": "./dist/transport/web.js",
+            "default": "./dist/transport/web.js"
+        },
+        "./transport/node": {
+            "types": "./dist/transport/node.d.ts",
+            "import": "./dist/transport/node.js",
+            "default": "./dist/transport/node.js"
+        }
+    },
+    "files": [
+        "dist",
+        "README.md",
+        "docs"
+    ],
+    "sideEffects": false,
+    "engines": {
+        "node": ">=22"
+    },
+    "scripts": {
+        "check": "tsc --noEmit -p tsconfig.json",
+        "build": "tsc -p tsconfig.build.json",
+        "format": "prettier --write .",
+        "format:check": "prettier --check .",
+        "prepack": "npm run build",
+        "test": "vitest run",
+        "test:coverage": "vitest run --coverage",
+        "check:tests": "tsc --noEmit -p tsconfig.test.json"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/vo0ov/gan-sdk-ts.git"
+    },
+    "bugs": {
+        "url": "https://github.com/vo0ov/gan-sdk-ts/issues"
+    },
+    "homepage": "https://github.com/vo0ov/gan-sdk-ts#readme",
+    "keywords": [
+        "gan",
+        "smart-cube",
+        "bluetooth",
+        "ble",
+        "speedcubing",
+        "typescript"
+    ],
+    "license": "UNLICENSED",
+    "devDependencies": {
+        "@types/node": "^26.6.11",
+        "@types/web-bluetooth": "0.0.22",
+        "@vitest/coverage-v8": "5.1.2",
+        "prettier": "3.10.2",
+        "typescript": "7.0.2",
+        "vitest": "5.1.2"
+    },
+    "dependencies": {
+        "@noble/ciphers": "2.5.0"
+    }
+}
