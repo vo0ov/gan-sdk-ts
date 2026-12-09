@@ -1,7 +1,6 @@
 {
     "name": "gan-sdk",
     "version": "1.0.0",
-    "private": true,
     "description": "TypeScript SDK for GAN smart cubes, robots and timers",
     "type": "module",
     "main": "./dist/index.js",
@@ -89,5 +88,10 @@
     },
     "dependencies": {
         "@noble/ciphers": "2.5.0"
+    },
+    "publishConfig": {
+        "registry": "https://registry.npmjs.org",
+        "access": "public",
+        "provenance": false
     }
 }

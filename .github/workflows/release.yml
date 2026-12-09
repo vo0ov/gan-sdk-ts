@@ -1,8 +1,133 @@
-name: Release preparation
+name: Release
+
 on:
+    release:
+        types: [published]
     workflow_dispatch:
+
 permissions:
     contents: read
+
+concurrency:
+    group: npm-release
+    cancel-in-progress: false
+
 jobs:
+    validate:
+        runs-on: ubuntu-latest
+        steps:
+            - uses: actions/checkout@v4
+              with:
+                  fetch-depth: 0
+                  persist-credentials: false
+            - name: Validate published release
+              if: github.event_name == 'release'
+              env:
+                  RELEASE_TAG: ${{ github.event.release.tag_name }}
+              run: |
+                  set -euo pipefail
+                  if [[ "$GITHUB_REPOSITORY" != "vo0ov/gan-sdk-ts" || "$GITHUB_REF" != "refs/tags/$RELEASE_TAG" ]]; then
+                      echo "::error::Expected a release tag in vo0ov/gan-sdk-ts"
+                      exit 1
+                  fi
+                  if ! git merge-base --is-ancestor "$GITHUB_SHA" refs/remotes/origin/main; then
+                      echo "::error::The release commit must belong to main"
+                      exit 1
+                  fi
+                  version=$(node -p 'require("./package.json").version')
+                  if [[ "$RELEASE_TAG" != "v$version" ]]; then
+                      echo "::error::Release tag must match package.json (v$version)"
+                      exit 1
+                  fi
     verify:
+        needs: validate
         uses: ./.github/workflows/ci.yml
+        with:
+            release-build: true
+
+    publish:
+        if: github.event_name == 'release' && github.event.action == 'published'
+        needs: verify
+        runs-on: ubuntu-latest
+        permissions:
+            contents: read
+            id-token: write
+        steps:
+            - uses: actions/download-artifact@v4
+              with:
+                  name: gan-sdk-build
+                  path: release-artifact
+            - uses: actions/setup-node@v6
+              with:
+                  node-version: '24'
+                  registry-url: https://registry.npmjs.org
+                  package-manager-cache: false
+            - name: Validate verified package
+              id: package
+              env:
+                  RELEASE_TAG: ${{ github.event.release.tag_name }}
+                  IS_PRERELEASE: ${{ github.event.release.prerelease }}
+              run: |
+                  set -euo pipefail
+                  shopt -s nullglob
+                  archives=(release-artifact/gan-sdk-*.tgz)
+                  if [[ "${#archives[@]}" != 1 ]]; then
+                      echo "::error::Expected exactly one verified npm archive"
+                      exit 1
+                  fi
+                  archive="${archives[0]}"
+                  tar -xOf "$archive" package/package.json | node --input-type=module -e '
+                      import { readFileSync } from "node:fs";
+                      const pkg = JSON.parse(readFileSync(0, "utf8"));
+                      if (pkg.name !== "gan-sdk" || "v" + pkg.version !== process.env.RELEASE_TAG)
+                          throw new Error("Package name or release tag mismatch");
+                      if (pkg.repository?.url !== "git+https://github.com/vo0ov/gan-sdk-ts.git")
+                          throw new Error("Package repository mismatch");
+                      if (pkg.private === true || pkg.publishConfig?.access !== "public" ||
+                          pkg.publishConfig?.registry !== "https://registry.npmjs.org" ||
+                          pkg.publishConfig?.provenance !== false)
+                          throw new Error("Expected a publishable public npm package");
+                      const prerelease = pkg.version.split("+")[0].includes("-");
+                      if (prerelease !== (process.env.IS_PRERELEASE === "true"))
+                          throw new Error("GitHub prerelease flag must match package version");
+                  '
+                  if ! tar -xOf "$archive" package/docs/third-party-notices.md > "$RUNNER_TEMP/gan-sdk-notices.md" || [[ ! -s "$RUNNER_TEMP/gan-sdk-notices.md" ]]; then
+                      echo "::error::Restore third-party license notices before publication"
+                      exit 1
+                  fi
+                  node -e '
+                      const [major, minor, patch] = process.argv[1].split(".").map(Number);
+                      if (major < 11 || (major === 11 && (minor < 5 || (minor === 5 && patch < 1))))
+                          throw new Error("Trusted publishing requires npm >= 11.5.1");
+                  ' "$(npm --version)"
+                  dist_tag=latest
+                  if [[ "$IS_PRERELEASE" == true ]]; then dist_tag=next; fi
+                  echo "archive=$archive" >> "$GITHUB_OUTPUT"
+                  echo "dist_tag=$dist_tag" >> "$GITHUB_OUTPUT"
+            - name: Verify existing first release
+              if: github.event.release.tag_name == 'v1.0.0'
+              env:
+                  ARCHIVE: ${{ steps.package.outputs.archive }}
+              run: |
+                  set -euo pipefail
+                  tmp=$(mktemp -d)
+                  mkdir "$tmp/published" "$tmp/local"
+                  npm pack gan-sdk@1.0.0 --ignore-scripts --pack-destination "$tmp" --registry=https://registry.npmjs.org
+                  node -e '
+                      const { createHash } = require("node:crypto");
+                      const { readFileSync } = require("node:fs");
+                      const integrity = "sha512-" + createHash("sha512").update(readFileSync(process.argv[1])).digest("base64");
+                      if (integrity !== "sha512-vvfV3NkoV3eIrH1CxW2hP9YDCBIupXGQNFwcM3dd6oWk4ORLy07GtedNO7SmzGD/JMVfWmGmxYfgJISz9ODydA==")
+                          throw new Error("Published 1.0.0 archive integrity mismatch");
+                  ' "$tmp/gan-sdk-1.0.0.tgz"
+                  tar -xzf "$tmp/gan-sdk-1.0.0.tgz" -C "$tmp/published"
+                  tar -xzf "$ARCHIVE" -C "$tmp/local"
+                  diff -qr -x README.md "$tmp/published/package" "$tmp/local/package"
+                  echo "gan-sdk@1.0.0 is already published; package contents match except updated README. No republish." >> "$GITHUB_STEP_SUMMARY"
+            - name: Publish package through trusted publishing
+              if: github.event.release.tag_name != 'v1.0.0'
+              env:
+                  ARCHIVE: ${{ steps.package.outputs.archive }}
+                  DIST_TAG: ${{ steps.package.outputs.dist_tag }}
+                  NPM_CONFIG_PROVENANCE: 'false'
+              run: npm publish "$ARCHIVE" --access public --tag "$DIST_TAG" --ignore-scripts --registry=https://registry.npmjs.org

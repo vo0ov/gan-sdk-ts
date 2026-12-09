@@ -4,6 +4,10 @@ on:
     pull_request:
     workflow_dispatch:
     workflow_call:
+        inputs:
+            release-build:
+                type: boolean
+                default: false
 
 permissions:
     contents: read
@@ -24,7 +28,7 @@ jobs:
             - uses: actions/setup-node@v4
               with:
                   node-version: ${{ matrix.node }}
-                  cache: npm
+                  cache: ${{ inputs.release-build != true && 'npm' || '' }}
             - run: npm ci
             - run: npm run check
             - run: npm run check:tests
