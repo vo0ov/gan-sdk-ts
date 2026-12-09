@@ -1,3 +1,10 @@
+export class UnsupportedFeatureError extends Error {
+    constructor(feature: string) {
+        super(`GAN feature is not supported: ${feature}`);
+        this.name = 'UnsupportedFeatureError';
+    }
+}
+
 export function isNotFoundError(error: unknown): boolean {
     return error instanceof Error && error.name === 'NotFoundError';
 }

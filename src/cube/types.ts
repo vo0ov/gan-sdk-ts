@@ -16,6 +16,9 @@ export interface Quaternion {
     readonly z: number;
     readonly w: number;
 }
+export interface CubeOptions {
+    readonly gyroscope: boolean;
+}
 export interface SmartCube<P extends Puzzle = Puzzle> {
     readonly puzzle: P;
     readonly connectionState: ConnectionState;
@@ -23,9 +26,7 @@ export interface SmartCube<P extends Puzzle = Puzzle> {
     readonly battery: number | null;
     connect(): Promise<void>;
     disconnect(): Promise<void>;
-    resetState(): Promise<void>;
     onMove(callback: (move: CubeMove) => void): Unsubscribe;
-    onGyroscope(callback: (rotation: Quaternion) => void): Unsubscribe;
     onConnectionChange(callback: (state: ConnectionState) => void): Unsubscribe;
     onBatteryChange(callback: (battery: number | null) => void): Unsubscribe;
 }

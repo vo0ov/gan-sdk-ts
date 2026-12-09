@@ -1,6 +1,6 @@
 {
     "name": "gan-sdk",
-    "version": "0.0.0",
+    "version": "1.0.0",
     "private": true,
     "description": "TypeScript SDK for GAN smart cubes, robots and timers",
     "type": "module",
@@ -31,6 +31,16 @@
             "types": "./dist/transport/node.d.ts",
             "import": "./dist/transport/node.js",
             "default": "./dist/transport/node.js"
+        },
+        "./timer": {
+            "types": "./dist/timer/index.d.ts",
+            "import": "./dist/timer/index.js",
+            "default": "./dist/timer/index.js"
+        },
+        "./robot": {
+            "types": "./dist/robot/index.d.ts",
+            "import": "./dist/robot/index.js",
+            "default": "./dist/robot/index.js"
         }
     },
     "files": [

@@ -406,3 +406,58 @@ describe('WebBleTransport', () => {
         await transport.disconnect();
     });
 });
+
+it('discovers GATT characteristics without reading, subscribing or writing, and distinguishes missing from failures', async () => {
+    const { server, char, transport } = setup();
+    await expect(transport.hasCharacteristic('s', 'c')).rejects.toThrow('not connected');
+    await transport.connect();
+    expect(await transport.hasCharacteristic('s', 'c')).toBe(true);
+    server.getCharacteristic.mockRejectedValueOnce(
+        Object.assign(new Error('missing'), { name: 'NotFoundError' }),
+    );
+    expect(await transport.hasCharacteristic('s', 'missing')).toBe(false);
+    server.getCharacteristic.mockRejectedValueOnce(new Error('permission denied'));
+    await expect(transport.hasCharacteristic('s', 'failure')).rejects.toThrow('permission denied');
+    expect(char.readValue).not.toHaveBeenCalled();
+    await transport.disconnect();
+});
+
+it('exposes an immutable complete GATT property snapshot without IO', async () => {
+    const { transport, char, server } = setup();
+    await expect(transport.getCharacteristicProperties('s', 'c')).rejects.toThrow('not connected');
+    await transport.connect();
+    expect(await transport.getCharacteristicProperties('s', 'c')).toBeNull();
+    char.properties = { write: true, writeWithoutResponse: false };
+    expect(await transport.getCharacteristicProperties('s', 'c')).toBeNull();
+    char.properties = { read: true, write: true, writeWithoutResponse: false, notify: false };
+    expect(await transport.getCharacteristicProperties('s', 'c')).toBeNull();
+    char.properties = {
+        read: true,
+        write: false,
+        writeWithoutResponse: true,
+        notify: true,
+        indicate: false,
+    };
+    const properties = await transport.getCharacteristicProperties('s', 'c');
+    expect(properties).toEqual({
+        read: true,
+        write: false,
+        writeWithoutResponse: true,
+        notify: true,
+        indicate: false,
+    });
+    expect(Object.isFrozen(properties)).toBe(true);
+    char.properties = { read: true, write: true, writeWithoutResponse: true, indicate: true };
+    expect(await transport.getCharacteristicProperties('s', 'c')).toBeNull();
+    char.properties = { write: true, writeWithoutResponse: true, notify: true, indicate: true };
+    expect(await transport.getCharacteristicProperties('s', 'c')).toBeNull();
+    expect(char.readValue).not.toHaveBeenCalled();
+    expect(char.startNotifications).not.toHaveBeenCalled();
+    server.getCharacteristic.mockRejectedValueOnce(
+        Object.assign(new Error('missing'), { name: 'NotFoundError' }),
+    );
+    await expect(transport.getCharacteristicProperties('s', 'missing')).rejects.toMatchObject({
+        name: 'NotFoundError',
+    });
+    await transport.disconnect();
+});

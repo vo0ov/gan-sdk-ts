@@ -8,7 +8,10 @@ import { COMMANDS, COMMAND_251, NOTIFICATIONS, SERVICES, command, decode } from 
 import type { Decoded, Generation, RequestKind } from './codec.js';
 import type { GanProtocol, ProtocolEvent } from './protocol.js';
 
-type Reply<P extends Puzzle> = Extract<Decoded<P>, { kind: 'state' | 'battery' | 'reset' }>;
+type Reply<P extends Puzzle> = Extract<
+    Decoded<P>,
+    { kind: 'state' | 'battery' | 'reset' | 'hardware' }
+>;
 interface Pending<P extends Puzzle> {
     resolve: (value: Reply<P>) => void;
     reject: (error: unknown) => void;
@@ -21,6 +24,7 @@ export class NotificationProtocol<P extends Puzzle> implements GanProtocol<P> {
     readonly puzzle: P;
     #generation: Generation;
     #cipher: GanCipher;
+    readonly #gyroscope: boolean;
     #transport: BleTransport | null = null;
     #listeners = new Set<(event: ProtocolEvent<P>) => void>();
     #unsubscribe: Unsubscribe | null = null;
@@ -37,12 +41,13 @@ export class NotificationProtocol<P extends Puzzle> implements GanProtocol<P> {
     #resetProbeRequired = false;
     #history = new Map<number, { state: CubeState<P>; move: Move | null; time: number | null }>();
 
-    constructor(generation: Generation, puzzle: P, mac: string) {
+    constructor(generation: Generation, puzzle: P, mac: string, gyroscope = true) {
         if (puzzle !== '2x2' && puzzle !== '3x3') throw new RangeError('Invalid puzzle');
         if (generation !== 4 && puzzle !== '3x3')
             throw new RangeError('This protocol supports only 3x3');
         this.puzzle = puzzle;
         this.#generation = generation;
+        this.#gyroscope = gyroscope;
         this.#command = COMMANDS[generation];
         this.#cipher = new GanCipher(mac, puzzle);
     }
@@ -100,6 +105,10 @@ export class NotificationProtocol<P extends Puzzle> implements GanProtocol<P> {
         return reply.state;
     }
 
+    async readHardware(): Promise<Extract<Reply<P>, { kind: 'hardware' }>> {
+        return this.#request('hardware');
+    }
+
     async readBattery(): Promise<number | null> {
         const reply = await this.#request('battery');
         return reply.level;
@@ -129,6 +138,7 @@ export class NotificationProtocol<P extends Puzzle> implements GanProtocol<P> {
 
     #request(kind: 'state'): Promise<Extract<Reply<P>, { kind: 'state' }>>;
     #request(kind: 'battery'): Promise<Extract<Reply<P>, { kind: 'battery' }>>;
+    #request(kind: 'hardware'): Promise<Extract<Reply<P>, { kind: 'hardware' }>>;
     #request(kind: 'reset'): Promise<Extract<Reply<P>, { kind: 'reset' }>>;
     #request(kind: RequestKind): Promise<Reply<P>> {
         const transport = this.#transport;
@@ -250,7 +260,12 @@ export class NotificationProtocol<P extends Puzzle> implements GanProtocol<P> {
     #receive(data: Uint8Array): void {
         let events: Decoded<P>[];
         try {
-            events = decode(this.#generation, this.#cipher.decrypt(data), this.puzzle);
+            events = decode(
+                this.#generation,
+                this.#cipher.decrypt(data),
+                this.puzzle,
+                this.#gyroscope,
+            );
         } catch (error) {
             this.#rejectAll(error);
             this.#invalidate();
@@ -273,6 +288,7 @@ export class NotificationProtocol<P extends Puzzle> implements GanProtocol<P> {
                 case 'gyro':
                     this.#notify({ type: 'gyroscope', rotation: event.rotation });
                     break;
+                case 'hardware':
                 case 'battery':
                 case 'reset':
                     this.#resolve(event);

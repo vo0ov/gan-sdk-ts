@@ -2,6 +2,7 @@ import { GanCipher } from '../src/internal/crypto.js';
 import type { BleTransport } from '../src/transport/transport.js';
 import type { Unsubscribe } from '../src/types.js';
 import type { Puzzle } from '../src/cube/types.js';
+import { SERVICES, COMMANDS, NOTIFICATIONS } from '../src/cube/protocols/codec.js';
 import type { Generation } from '../src/cube/protocols/codec.js';
 
 export const MAC = '00:11:22:33:44:55';
@@ -128,6 +129,13 @@ export class FakeBle implements BleTransport {
         this.generation = generation;
         this.cipher = new GanCipher(mac, puzzle);
     }
+    async hasCharacteristic(service: string, characteristic: string): Promise<boolean> {
+        return (
+            service === SERVICES[this.generation] &&
+            (characteristic === COMMANDS[this.generation] ||
+                characteristic === NOTIFICATIONS[this.generation])
+        );
+    }
     async connect(): Promise<void> {}
     async disconnect(): Promise<void> {}
     async read(): Promise<Uint8Array> {
@@ -155,7 +163,18 @@ export class FakeBle implements BleTransport {
                 : this.generation === 3
                   ? plain[1] === 7
                   : plain[3] === 0xef;
-        if (isState) this.send(statePacket(this.generation));
+        if (this.generation === 2 && plain[0] === 5) {
+            const hardware = new Uint8Array(20);
+            hardware[0] = 0x50;
+            hardware[13] = 0x80;
+            this.send(hardware);
+        } else if (this.generation === 3 && plain[0] === 0x68 && plain[1] === 4) {
+            const hardware = new Uint8Array(20);
+            hardware.set([0x55, 7, 8, 0, ...new TextEncoder().encode('icV2S'), 0, 0]);
+            this.send(hardware);
+        } else if (this.generation === 4 && plain[0] === 0xdf) {
+            this.send(packet4(tlv(0xfc, [0, ...new TextEncoder().encode('GAN16ui')])));
+        } else if (isState) this.send(statePacket(this.generation));
         else if (isBattery) this.send(batteryPacket(this.generation));
         else if (this.generation === 4 && plain[0] === 0xd2) this.send(packet4(tlv(0xd2, [1])));
     }

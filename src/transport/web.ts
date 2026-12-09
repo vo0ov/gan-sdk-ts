@@ -1,12 +1,15 @@
-import { abortError, notConnectedError } from '../internal/errors.js';
+import { isNotFoundError, abortError, notConnectedError } from '../internal/errors.js';
 import { deadline, SerialQueue } from '../internal/queue.js';
 import { Signal } from '../internal/signal.js';
 import type { Unsubscribe } from '../types.js';
-import type { BleTransport } from './transport.js';
+import type { BleTransport, BleCharacteristicProperties } from './transport.js';
 
 export interface WebBleCharacteristic extends EventTarget {
     readonly properties?:
         | {
+              readonly read?: boolean;
+              readonly notify?: boolean;
+              readonly indicate?: boolean;
               readonly write: boolean;
               readonly writeWithoutResponse: boolean;
           }
@@ -96,6 +99,42 @@ export class WebBleTransport implements BleTransport {
         this.#clear();
         this.#device.removeEventListener('gattserverdisconnected', this.#onDisconnect);
         this.#device.gatt?.disconnect();
+    }
+
+    hasCharacteristic(service: string, characteristic: string): Promise<boolean> {
+        return this.#run(async (server, epoch) => {
+            try {
+                await this.#characteristic(server, epoch, service, characteristic);
+                return true;
+            } catch (error) {
+                if (isNotFoundError(error)) return false;
+                throw error;
+            }
+        });
+    }
+
+    getCharacteristicProperties(
+        service: string,
+        characteristic: string,
+    ): Promise<BleCharacteristicProperties | null> {
+        return this.#run(async (server, epoch) => {
+            const properties = (await this.#characteristic(server, epoch, service, characteristic))
+                .properties;
+            if (
+                !properties ||
+                properties.read === undefined ||
+                properties.notify === undefined ||
+                properties.indicate === undefined
+            )
+                return null;
+            return Object.freeze({
+                read: properties.read,
+                write: properties.write,
+                writeWithoutResponse: properties.writeWithoutResponse,
+                notify: properties.notify,
+                indicate: properties.indicate,
+            });
+        });
     }
 
     read(service: string, characteristic: string): Promise<Uint8Array> {

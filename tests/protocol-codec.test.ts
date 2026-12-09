@@ -84,7 +84,10 @@ describe('GAN binary protocol formats', () => {
         });
         expect(() => decode(2, batch(1, [6]), '3x3')).toThrow('move');
         expect(decode(2, new Uint8Array(16).fill(0xd0), '3x3')).toEqual([{ kind: 'disconnect' }]);
-        expect(decode(2, new Uint8Array(20).fill(0x50), '3x3')).toEqual([]);
+        expect(decode(2, new Uint8Array(20).fill(0x50), '3x3')).toEqual([
+            { kind: 'hardware', model: 'PPPPPPPP', gyroscope: false },
+        ]);
+        expect(decode(2, new Uint8Array(20).fill(0x60), '3x3')).toEqual([]);
         expect(() => decode(2, new Uint8Array(15), '3x3')).toThrow('length');
         expect(() => decode(2, new Uint8Array(21), '3x3')).toThrow('length');
         expect(() => decode(2, batch(1).slice(0, 16), '3x3')).toThrow();

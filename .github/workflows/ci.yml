@@ -31,7 +31,7 @@ jobs:
             - run: npm run format:check
             - run: npm run test:coverage
             - run: npm run build
-            - run: node --input-type=module -e "await import('./dist/index.js'); await import('./dist/cube/index.js'); await import('./dist/transport/web.js'); await import('./dist/transport/node.js')"
+            - run: node --input-type=module -e "await import('./dist/index.js'); await import('./dist/cube/index.js'); await import('./dist/timer/index.js'); await import('./dist/robot/index.js'); await import('./dist/transport/web.js'); await import('./dist/transport/node.js')"
             - run: npm pack --dry-run
             - uses: actions/upload-artifact@v4
               if: always()

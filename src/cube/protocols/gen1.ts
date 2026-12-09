@@ -22,6 +22,7 @@ const SUFFIXES = ['', '2', "'"] as const;
 
 export class GanGen1Protocol implements GanProtocol<'3x3'> {
     readonly puzzle = '3x3';
+    readonly resetSupported = false;
     readonly #queue = new SerialQueue();
     #context: { transport: BleTransport; cipher: Gen1Cipher } | null = null;
     #emit: ((event: ProtocolEvent<'3x3'>) => void) | null = null;
@@ -32,8 +33,11 @@ export class GanGen1Protocol implements GanProtocol<'3x3'> {
     #pendingState: Promise<CubeState<'3x3'>> | null = null;
     #lastTime: number | null = null;
 
-    constructor(puzzle: '3x3' = '3x3') {
+    readonly #gyroscope: boolean;
+
+    constructor(puzzle: '3x3' = '3x3', gyroscope = true) {
         if (puzzle !== '3x3') throw new RangeError('GAN Gen1 supports only 3x3 cubes');
+        this.#gyroscope = gyroscope;
     }
 
     async initialize(
@@ -177,16 +181,18 @@ export class GanGen1Protocol implements GanProtocol<'3x3'> {
         let state = this.#state;
         if (!state) return;
         const packet = await this.#data(epoch, STATE, 19);
-        const view = new DataView(packet.buffer, packet.byteOffset, packet.byteLength);
-        const x = view.getInt16(0, true) / 16384;
-        const y = view.getInt16(2, true) / 16384;
-        const z = view.getInt16(4, true) / 16384;
-        const length = x * x + y * y + z * z;
-        if (length <= 1)
-            this.#emit?.({
-                type: 'gyroscope',
-                rotation: { x, y: z, z: -y, w: Math.sqrt(1 - length) },
-            });
+        if (this.#gyroscope) {
+            const view = new DataView(packet.buffer, packet.byteOffset, packet.byteLength);
+            const x = view.getInt16(0, true) / 16384;
+            const y = view.getInt16(2, true) / 16384;
+            const z = view.getInt16(4, true) / 16384;
+            const length = x * x + y * y + z * z;
+            if (length <= 1)
+                this.#emit?.({
+                    type: 'gyroscope',
+                    rotation: { x, y: z, z: -y, w: Math.sqrt(1 - length) },
+                });
+        }
         const serial = Number(packet[12]);
         const count = (serial - this.#serial) & 255;
         if (count === 0) return;

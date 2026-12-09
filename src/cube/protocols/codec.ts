@@ -10,9 +10,10 @@ export type Decoded<P extends Puzzle> =
     | { kind: 'batch'; serial: number; moves: ReadonlyArray<{ move: Move; elapsed: number }> }
     | { kind: 'gyro'; rotation: Quaternion }
     | { kind: 'battery'; level: number }
+    | { kind: 'hardware'; model: string; gyroscope?: boolean }
     | { kind: 'reset'; result: number | null }
     | { kind: 'disconnect' };
-export type RequestKind = 'state' | 'battery' | 'reset';
+export type RequestKind = 'state' | 'battery' | 'reset' | 'hardware';
 
 export const SERVICES = {
     2: '6e400001-b5a3-f393-e0a9-e50e24dc4179',
@@ -34,11 +35,17 @@ export const COMMAND_251 = '0000fff7-0000-1000-8000-00805f9b34fb';
 export function command(generation: Generation, kind: RequestKind): Uint8Array {
     const reset = [0x05, 0x39, 0x77, 0, 0, 1, 0x23, 0x45, 0x67, 0x89, 0xab, 0, 0];
     const prefixes = {
-        2: { state: [4], battery: [9], reset: [0x0a, ...reset] },
-        3: { state: [0x68, 1], battery: [0x68, 7], reset: [0x68, 5, ...reset] },
+        2: { state: [4], battery: [9], hardware: [5], reset: [0x0a, ...reset] },
+        3: {
+            state: [0x68, 1],
+            battery: [0x68, 7],
+            hardware: [0x68, 4],
+            reset: [0x68, 5, ...reset],
+        },
         4: {
             state: [0xdd, 4, 0, 0xed, 0, 0],
             battery: [0xdd, 4, 0, 0xef, 0, 0],
+            hardware: [0xdf, 3, 0, 0, 0],
             reset: [0xd2, 0x0d, ...reset],
         },
     };
@@ -100,12 +107,16 @@ function battery<P extends Puzzle>(level: number): Decoded<P> {
     return { kind: 'battery', level };
 }
 
-function gen2<P extends Puzzle>(data: Uint8Array, puzzle: P): Decoded<P>[] {
+function model(data: Uint8Array): string {
+    return new TextDecoder().decode(data).replace(/\0/g, '').trim();
+}
+
+function gen2<P extends Puzzle>(data: Uint8Array, puzzle: P, gyroscope: boolean): Decoded<P>[] {
     if (data.length < 16 || data.length > 20)
         throw new RangeError('Invalid GAN Gen2 packet length');
     switch (readBits(data, 0, 4)) {
         case 1:
-            return [{ kind: 'gyro', rotation: quaternion(data, 4) }];
+            return gyroscope ? [{ kind: 'gyro', rotation: quaternion(data, 4) }] : [];
         case 2:
             return [
                 {
@@ -119,6 +130,14 @@ function gen2<P extends Puzzle>(data: Uint8Array, puzzle: P): Decoded<P>[] {
             ];
         case 4:
             return [state(data, 2, puzzle)];
+        case 5:
+            return [
+                {
+                    kind: 'hardware',
+                    model: model(data.subarray(5, 13)),
+                    gyroscope: readBits(data, 104, 1) === 1,
+                },
+            ];
         case 9:
             return [battery(readBits(data, 8, 8))];
         case 0x0d:
@@ -150,6 +169,9 @@ function gen3<P extends Puzzle>(data: Uint8Array, puzzle: P): Decoded<P>[] {
             ];
         case 2:
             return [state(frame, 3, puzzle)];
+        case 7:
+            if (frame.length < 11) return [];
+            return [{ kind: 'hardware', model: model(frame.subarray(4, 9)) }];
         case 0x10:
             return [battery(readBits(frame, 24, 8))];
         case 0x11:
@@ -159,7 +181,7 @@ function gen3<P extends Puzzle>(data: Uint8Array, puzzle: P): Decoded<P>[] {
     }
 }
 
-function gen4<P extends Puzzle>(data: Uint8Array, puzzle: P): Decoded<P>[] {
+function gen4<P extends Puzzle>(data: Uint8Array, puzzle: P, gyroscope: boolean): Decoded<P>[] {
     if (data.length < 16 || data.length > 255)
         throw new RangeError('Invalid GAN Gen4 packet length');
     if (crc16Ccitt(data.subarray(0, -2)) !== little(data, data.length - 2, 2)) {
@@ -190,7 +212,10 @@ function gen4<P extends Puzzle>(data: Uint8Array, puzzle: P): Decoded<P>[] {
                 decoded.push(state(frame, 4, puzzle));
                 break;
             case 0xec:
-                decoded.push({ kind: 'gyro', rotation: quaternion(frame, 16) });
+                if (gyroscope) decoded.push({ kind: 'gyro', rotation: quaternion(frame, 16) });
+                break;
+            case 0xfc:
+                if (length > 1) decoded.push({ kind: 'hardware', model: model(frame.subarray(3)) });
                 break;
             case 0xef:
                 if (readBits(frame, 16, 8) === 0)
@@ -217,8 +242,9 @@ export function decode<P extends Puzzle>(
     generation: Generation,
     data: Uint8Array,
     puzzle: P,
+    gyroscope = true,
 ): Decoded<P>[] {
-    if (generation === 2) return gen2(data, puzzle);
+    if (generation === 2) return gen2(data, puzzle, gyroscope);
     if (generation === 3) return gen3(data, puzzle);
-    return gen4(data, puzzle);
+    return gen4(data, puzzle, gyroscope);
 }

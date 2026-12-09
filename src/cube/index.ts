@@ -1,7 +1,11 @@
-export { GanCube } from './cube.js';
-export { GanGen1Protocol } from './protocols/gen1.js';
-export { GanGen2Protocol } from './protocols/gen2.js';
-export { GanGen3Protocol } from './protocols/gen3.js';
-export { GanGen4Protocol } from './protocols/gen4.js';
-export type { GanProtocol, ProtocolEvent } from './protocols/protocol.js';
-export type { Puzzle, Face, Move, CubeState, CubeMove, Quaternion, SmartCube } from './types.js';
+export { GanCube3x3V1, GanCube3x3V2, GanCube3x3V3, GanCube3x3V4, GanCube2x2V4 } from './cube.js';
+export type {
+    Puzzle,
+    Face,
+    Move,
+    CubeState,
+    CubeMove,
+    Quaternion,
+    SmartCube,
+    CubeOptions,
+} from './types.js';

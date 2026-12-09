@@ -508,3 +508,60 @@ describe('NodeBleTransport', () => {
         await transport.disconnect();
     });
 });
+
+it('discovers GATT characteristics without reading, subscribing or writing, and distinguishes missing from failures', async () => {
+    const { peripheral, char, transport } = setup();
+    await expect(transport.hasCharacteristic(SERVICE, CHARACTERISTIC)).rejects.toThrow(
+        'not connected',
+    );
+    await transport.connect();
+    expect(await transport.hasCharacteristic(SERVICE, CHARACTERISTIC)).toBe(true);
+    peripheral.discoverSomeServicesAndCharacteristicsAsync.mockResolvedValueOnce({
+        characteristics: [],
+    });
+    expect(await transport.hasCharacteristic(SERVICE, 'missing')).toBe(false);
+    peripheral.discoverSomeServicesAndCharacteristicsAsync.mockRejectedValueOnce(
+        new Error('permission denied'),
+    );
+    await expect(transport.hasCharacteristic(SERVICE, 'failure')).rejects.toThrow(
+        'permission denied',
+    );
+    expect(char.readAsync).not.toHaveBeenCalled();
+    await transport.disconnect();
+});
+
+it('exposes an immutable complete Noble GATT property snapshot without IO', async () => {
+    const { transport, char, peripheral } = setup();
+    await expect(transport.getCharacteristicProperties(SERVICE, CHARACTERISTIC)).rejects.toThrow(
+        'not connected',
+    );
+    await transport.connect();
+    expect(await transport.getCharacteristicProperties(SERVICE, CHARACTERISTIC)).toBeNull();
+    char.properties = ['read', 'write', 'notify'];
+    const properties = await transport.getCharacteristicProperties(SERVICE, CHARACTERISTIC);
+    expect(properties).toEqual({
+        read: true,
+        write: true,
+        writeWithoutResponse: false,
+        notify: true,
+        indicate: false,
+    });
+    expect(Object.isFrozen(properties)).toBe(true);
+    char.properties = ['writeWithoutResponse', 'indicate'];
+    expect(await transport.getCharacteristicProperties(SERVICE, CHARACTERISTIC)).toEqual({
+        read: false,
+        write: false,
+        writeWithoutResponse: true,
+        notify: false,
+        indicate: true,
+    });
+    expect(char.readAsync).not.toHaveBeenCalled();
+    expect(char.subscribeAsync).not.toHaveBeenCalled();
+    peripheral.discoverSomeServicesAndCharacteristicsAsync.mockResolvedValueOnce({
+        characteristics: [],
+    });
+    await expect(transport.getCharacteristicProperties(SERVICE, 'fff7')).rejects.toMatchObject({
+        name: 'NotFoundError',
+    });
+    await transport.disconnect();
+});

@@ -7,7 +7,7 @@ export class GanGen3Protocol implements GanProtocol<'3x3'> {
     readonly puzzle: '3x3';
     #protocol: NotificationProtocol<'3x3'>;
     constructor(puzzle: '3x3', mac: string) {
-        this.#protocol = new NotificationProtocol(3, puzzle, mac);
+        this.#protocol = new NotificationProtocol(3, puzzle, mac, false);
         this.puzzle = puzzle;
     }
     initialize(
@@ -21,6 +21,9 @@ export class GanGen3Protocol implements GanProtocol<'3x3'> {
     }
     readState(): Promise<CubeState<'3x3'>> {
         return this.#protocol.readState();
+    }
+    readHardware() {
+        return this.#protocol.readHardware();
     }
     readBattery(): Promise<number | null> {
         return this.#protocol.readBattery();

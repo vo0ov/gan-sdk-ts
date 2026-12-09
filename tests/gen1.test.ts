@@ -1,5 +1,6 @@
 import { createCipheriv } from 'node:crypto';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { GanCube3x3V1, GanCube2x2V4 } from '../src/index.js';
 import { GanGen1Protocol } from '../src/cube/protocols/gen1.js';
 import type { ProtocolEvent } from '../src/cube/protocols/protocol.js';
 import { applyMove, solvedState } from '../src/cube/state/common.js';
@@ -45,6 +46,14 @@ class Gen1Transport implements BleTransport {
     battery = new Uint8Array(16);
     intercept: ((characteristic: string) => Promise<Uint8Array | undefined>) | undefined;
     reads: string[] = [];
+    async hasCharacteristic(service: string, characteristic: string): Promise<boolean> {
+        return (
+            service.startsWith('0000fff0') &&
+            ['fff2', 'fff5', 'fff6', 'fff7'].some((uuid) =>
+                characteristic.startsWith('0000' + uuid),
+            )
+        );
+    }
     connect = vi.fn(async () => undefined);
     disconnect = vi.fn(async () => undefined);
     write = vi.fn(async () => undefined);
@@ -408,4 +417,58 @@ it('suppresses an in-flight poll result after disconnect', async () => {
     await vi.advanceTimersByTimeAsync(1);
     expect(events).toEqual([]);
     expect(vi.getTimerCount()).toBe(0);
+});
+
+describe('explicit legacy cube generation', () => {
+    it.each([true, false])(
+        'honors explicit gyro option %s without querying the model',
+        async (enabled) => {
+            const transport = new Gen1Transport();
+            transport.intercept = async (characteristic) => {
+                if (characteristic.startsWith('00002a24'))
+                    throw new Error('model query not allowed');
+                return undefined;
+            };
+            transport.battery[7] = 73;
+            const options = { gyroscope: enabled };
+            const cube = new GanCube3x3V1(transport, options);
+            options.gyroscope = !enabled;
+            expect(cube.puzzle).toBe('3x3');
+            expect(cube.state).toBeNull();
+            expect(cube.connectionState).toBe('disconnected');
+            const moves = vi.fn(),
+                batteries = vi.fn(),
+                connections = vi.fn(),
+                rotations = vi.fn();
+            cube.onMove(moves);
+            cube.onBatteryChange(batteries);
+            cube.onConnectionChange(connections);
+            cube.onGyroscope(rotations);
+            await cube.connect();
+            expect(cube.battery).toBe(73);
+            expect(batteries).toHaveBeenCalledExactlyOnceWith(73);
+            expect(cube.state).toEqual(solvedState('3x3'));
+            expect('resetState' in cube).toBe(false);
+            expect(cube.connectionState).toBe('connected');
+            expect(transport.write).not.toHaveBeenCalled();
+            expect(transport.reads.some((c) => c.startsWith('00002a24'))).toBe(false);
+            await vi.advanceTimersByTimeAsync(30);
+            expect(rotations).toHaveBeenCalledTimes(enabled ? 1 : 0);
+            new DataView(transport.state.buffer).setInt16(0, 8192, true);
+            transport.moves(1, [3], [10]);
+            await vi.advanceTimersByTimeAsync(30);
+            expect(rotations).toHaveBeenCalledTimes(enabled ? 2 : 0);
+            expect(moves).toHaveBeenCalledOnce();
+            expect(cube.state).toEqual(applyMove(solvedState('3x3'), 'R'));
+            await cube.disconnect();
+            expect(vi.getTimerCount()).toBe(0);
+        },
+    );
+
+    it('rejects the legacy layout when a Gen4 2x2 class is selected', async () => {
+        const cube = new GanCube2x2V4(new Gen1Transport(), '00:11:22:33:44:55', {
+            gyroscope: true,
+        });
+        await expect(cube.connect()).rejects.toThrow('GATT layout');
+    });
 });

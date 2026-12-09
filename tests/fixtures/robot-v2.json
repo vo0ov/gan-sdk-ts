@@ -1,0 +1,163 @@
+{
+    "schemaVersion": 1,
+    "sources": [
+        "reverse/docs/data/robot-v2/live-readonly.json",
+        "reverse/research/logs/sdk/live-motion.json"
+    ],
+    "model": {
+        "raw_hex": "47414e20526f626f74437562655632",
+        "text": "GAN RobotCubeV2"
+    },
+    "gatt": {
+        "00002a24-0000-1000-8000-00805f9b34fb": ["read"],
+        "0000fff1-0000-1000-8000-00805f9b34fb": ["write", "read"],
+        "0000fff2-0000-1000-8000-00805f9b34fb": ["read"],
+        "0000fff3-0000-1000-8000-00805f9b34fb": ["write", "read"],
+        "0000fff4-0000-1000-8000-00805f9b34fb": ["write", "notify"],
+        "0000fff5-0000-1000-8000-00805f9b34fb": ["write", "read"],
+        "0000fff6-0000-1000-8000-00805f9b34fb": ["write", "read"],
+        "0000fff7-0000-1000-8000-00805f9b34fb": ["write", "read"],
+        "0000fff8-0000-1000-8000-00805f9b34fb": ["write", "read"]
+    },
+    "statusInitial": {
+        "moves_remaining": 0,
+        "rgb": null,
+        "cube_present": null,
+        "ready": null
+    },
+    "notifications": [
+        {
+            "kind": "status",
+            "opcode": 3,
+            "raw_hex": "0300ff000000",
+            "rgb": [0, 255, 0],
+            "cube_present": true,
+            "ready": true,
+            "cube_on_raw": 0,
+            "robot_ready_raw": 0,
+            "error": null
+        }
+    ],
+    "physicalPlacementFlagsValidated": false,
+    "physicalMotion": {
+        "passed": true,
+        "before": {
+            "facelets": "UUUUUUUUURRRRRRRRRFFFFFFFFFDDDDDDDDDLLLLLLLLLBBBBBBBBB",
+            "is_solved": true,
+            "corners": [0, 1, 2, 3, 4, 5, 6, 7],
+            "corner_orientation": [0, 0, 0, 0, 0, 0, 0, 0],
+            "edges": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+            "edge_orientation": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+        },
+        "stages": [
+            {
+                "name": "D",
+                "execution": {
+                    "algorithm": "D",
+                    "physical_algorithm": "D",
+                    "packets_sent": 1,
+                    "packets_total": 1,
+                    "moves_sent": 1,
+                    "moves_total": 1,
+                    "completed": true,
+                    "elapsed": 0.9880611249999998,
+                    "uncertain": false
+                },
+                "observed": {
+                    "kind": "move",
+                    "app_id": 1,
+                    "opcode": 1,
+                    "data": {
+                        "time": 876462,
+                        "step": 74,
+                        "face": 3,
+                        "direction": 0,
+                        "face_bits": 1,
+                        "move": "D",
+                        "formula": 6
+                    },
+                    "raw_hex": "0107ae5f0d004a0001",
+                    "host_time": 15.86582525,
+                    "crc_valid": true
+                },
+                "state": {
+                    "facelets": "UUUUUUUUURRRRRRFFFFFFFFFLLLDDDDDDDDDLLLLLLBBBBBBBBBRRR",
+                    "is_solved": false,
+                    "corners": [0, 1, 2, 3, 5, 6, 7, 4],
+                    "corner_orientation": [0, 0, 0, 0, 0, 0, 0, 0],
+                    "edges": [0, 1, 2, 3, 5, 6, 7, 4, 8, 9, 10, 11],
+                    "edge_orientation": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+                }
+            },
+            {
+                "name": "D prime",
+                "execution": {
+                    "algorithm": "D'",
+                    "physical_algorithm": "D'",
+                    "packets_sent": 1,
+                    "packets_total": 1,
+                    "moves_sent": 1,
+                    "moves_total": 1,
+                    "completed": true,
+                    "elapsed": 0.77980625,
+                    "uncertain": false
+                },
+                "state_restored": true
+            },
+            {
+                "name": "placement probe and five-face sequence",
+                "result": {
+                    "plan": {
+                        "source": "UUUUUUBLLURRURRUFFLFFLFFLFFFRRDDDDDDLLDLLDBBDBBBBBBRRR",
+                        "target": "URRBUFBDDBUULRBDDBULLUFFDBRLDFFDFURRFLLULLRRFFULRBBDDB",
+                        "orientation": {
+                            "up": "U",
+                            "front": "F"
+                        },
+                        "algorithm": "R F D L B",
+                        "kind": "algorithm"
+                    },
+                    "execution": {
+                        "algorithm": "R F D L B",
+                        "physical_algorithm": "R F D L B",
+                        "packets_sent": 1,
+                        "packets_total": 1,
+                        "moves_sent": 5,
+                        "moves_total": 5,
+                        "completed": true,
+                        "elapsed": 1.830927625000001,
+                        "uncertain": false
+                    },
+                    "verified": true
+                }
+            },
+            {
+                "name": "solve to original state",
+                "result": {
+                    "plan": {
+                        "source": "URRBUFBDDBUULRBDDBULLUFFDBRLDFFDFURRFLLULLRRFFULRBBDDB",
+                        "target": "UUUUUUUUURRRRRRRRRFFFFFFFFFDDDDDDDDDLLLLLLLLLBBBBBBBBB",
+                        "orientation": {
+                            "up": "U",
+                            "front": "F"
+                        },
+                        "algorithm": "B' L' D' F' R' F' D'",
+                        "kind": "solve"
+                    },
+                    "execution": {
+                        "algorithm": "B' L' D' F' R' F' D'",
+                        "physical_algorithm": "B' L' D' F' R' F' D'",
+                        "packets_sent": 1,
+                        "packets_total": 1,
+                        "moves_sent": 7,
+                        "moves_total": 7,
+                        "completed": true,
+                        "elapsed": 2.160844708999999,
+                        "uncertain": false
+                    },
+                    "verified": true
+                }
+            }
+        ]
+    }
+}

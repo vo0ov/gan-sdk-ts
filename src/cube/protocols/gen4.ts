@@ -7,8 +7,8 @@ import { NotificationProtocol } from './shared.js';
 export class GanGen4Protocol<P extends Puzzle> implements GanProtocol<P> {
     readonly puzzle: P;
     #protocol: NotificationProtocol<P>;
-    constructor(puzzle: P, mac: string) {
-        this.#protocol = new NotificationProtocol(4, puzzle, mac);
+    constructor(puzzle: P, mac: string, gyroscope = true) {
+        this.#protocol = new NotificationProtocol(4, puzzle, mac, gyroscope);
         this.puzzle = puzzle;
     }
     initialize(transport: BleTransport, emit: (event: ProtocolEvent<P>) => void): Promise<void> {
@@ -19,6 +19,9 @@ export class GanGen4Protocol<P extends Puzzle> implements GanProtocol<P> {
     }
     readState(): Promise<CubeState<P>> {
         return this.#protocol.readState();
+    }
+    readHardware() {
+        return this.#protocol.readHardware();
     }
     readBattery(): Promise<number | null> {
         return this.#protocol.readBattery();

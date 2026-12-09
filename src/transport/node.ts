@@ -1,9 +1,14 @@
 import { Buffer } from 'node:buffer';
-import { abortError, notConnectedError, notFoundError } from '../internal/errors.js';
+import {
+    isNotFoundError,
+    abortError,
+    notConnectedError,
+    notFoundError,
+} from '../internal/errors.js';
 import { deadline, SerialQueue } from '../internal/queue.js';
 import { Signal } from '../internal/signal.js';
 import type { Unsubscribe } from '../types.js';
-import type { BleTransport } from './transport.js';
+import type { BleTransport, BleCharacteristicProperties } from './transport.js';
 
 export interface NodeBleCharacteristic {
     readonly properties?: readonly string[] | undefined;
@@ -105,6 +110,36 @@ export class NodeBleTransport implements BleTransport {
         this.#clear();
         this.#peripheral.removeListener('disconnect', this.#onDisconnect);
         return this.#stopNative();
+    }
+
+    hasCharacteristic(service: string, characteristic: string): Promise<boolean> {
+        return this.#run(async (epoch) => {
+            try {
+                await this.#characteristic(epoch, service, characteristic);
+                return true;
+            } catch (error) {
+                if (isNotFoundError(error)) return false;
+                throw error;
+            }
+        });
+    }
+
+    getCharacteristicProperties(
+        service: string,
+        characteristic: string,
+    ): Promise<BleCharacteristicProperties | null> {
+        return this.#run(async (epoch) => {
+            const properties = (await this.#characteristic(epoch, service, characteristic))
+                .properties;
+            if (!properties) return null;
+            return Object.freeze({
+                read: properties.includes('read'),
+                write: properties.includes('write'),
+                writeWithoutResponse: properties.includes('writeWithoutResponse'),
+                notify: properties.includes('notify'),
+                indicate: properties.includes('indicate'),
+            });
+        });
     }
 
     read(service: string, characteristic: string): Promise<Uint8Array> {

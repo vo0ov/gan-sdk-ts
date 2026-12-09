@@ -1,0 +1,3419 @@
+{
+    "schemaVersion": 1,
+    "description": "Реальные фрагменты журнала TIMER LAB от 09.12.2026. Каждый экспорт содержит последние 160 записей; начальные части отсутствуют. Исходные BLE-пакеты, время, последовательность, ошибки и наблюдения сохранены без исправлений. Записи SDK и результаты старых проверок не являются эталоном поведения новой версии.",
+    "captures": [
+        {
+            "id": "initial",
+            "source": "Pasted text(10).txt",
+            "generation": 1,
+            "device": "GAN Smart Timer V1",
+            "partial": true,
+            "events": [
+                {
+                    "n": 943,
+                    "at": "2026-12-09T10:04:00.978Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 944,
+                    "at": "2026-12-09T10:04:00.979Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 945,
+                    "at": "2026-12-09T10:04:00.981Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 946,
+                    "at": "2026-12-09T10:04:01.000Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 947,
+                    "at": "2026-12-09T10:04:01.090Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 948,
+                    "at": "2026-12-09T10:04:01.094Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 949,
+                    "at": "2026-12-09T10:04:01.097Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 950,
+                    "at": "2026-12-09T10:04:01.099Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 951,
+                    "at": "2026-12-09T10:04:01.100Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 952,
+                    "at": "2026-12-09T10:04:01.103Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 953,
+                    "at": "2026-12-09T10:04:01.120Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 954,
+                    "at": "2026-12-09T10:04:01.180Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 955,
+                    "at": "2026-12-09T10:04:01.184Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 956,
+                    "at": "2026-12-09T10:04:01.210Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 957,
+                    "at": "2026-12-09T10:04:01.213Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 958,
+                    "at": "2026-12-09T10:04:01.215Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 959,
+                    "at": "2026-12-09T10:04:01.217Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 960,
+                    "at": "2026-12-09T10:04:01.218Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 961,
+                    "at": "2026-12-09T10:04:01.220Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 962,
+                    "at": "2026-12-09T10:04:01.240Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 963,
+                    "at": "2026-12-09T10:04:01.300Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 03 5D 1E"
+                },
+                {
+                    "n": 964,
+                    "at": "2026-12-09T10:04:01.303Z",
+                    "kind": "state",
+                    "state": "running",
+                    "elapsed": 0,
+                    "source": "estimated"
+                },
+                {
+                    "n": 965,
+                    "at": "2026-12-09T10:04:01.305Z",
+                    "kind": "start",
+                    "state": "running"
+                },
+                {
+                    "n": 966,
+                    "at": "2026-12-09T10:04:02.860Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 08 01 04 00 01 22 02 40 B5"
+                },
+                {
+                    "n": 967,
+                    "at": "2026-12-09T10:04:02.863Z",
+                    "kind": "state",
+                    "state": "stopped",
+                    "elapsed": 1546,
+                    "source": "device"
+                },
+                {
+                    "n": 968,
+                    "at": "2026-12-09T10:04:02.866Z",
+                    "kind": "stop",
+                    "time": 1546,
+                    "state": "stopped",
+                    "elapsed": 1546,
+                    "source": "device"
+                },
+                {
+                    "n": 969,
+                    "at": "2026-12-09T10:04:03.130Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 07 D9 5E"
+                },
+                {
+                    "n": 970,
+                    "at": "2026-12-09T10:04:03.133Z",
+                    "kind": "state",
+                    "state": "finished",
+                    "elapsed": 1546,
+                    "source": "device"
+                },
+                {
+                    "n": 971,
+                    "at": "2026-12-09T10:04:11.620Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 08 01 05 00 01 22 02 11 1F"
+                },
+                {
+                    "n": 972,
+                    "at": "2026-12-09T10:04:11.622Z",
+                    "kind": "state",
+                    "state": "idle",
+                    "elapsed": 0,
+                    "source": "device"
+                },
+                {
+                    "n": 973,
+                    "at": "2026-12-09T10:04:12.700Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 974,
+                    "at": "2026-12-09T10:04:12.703Z",
+                    "kind": "state",
+                    "state": "ready",
+                    "elapsed": null,
+                    "source": null
+                },
+                {
+                    "n": 975,
+                    "at": "2026-12-09T10:04:12.706Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 976,
+                    "at": "2026-12-09T10:04:12.709Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 977,
+                    "at": "2026-12-09T10:04:12.711Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 978,
+                    "at": "2026-12-09T10:04:12.713Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 979,
+                    "at": "2026-12-09T10:04:12.790Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 980,
+                    "at": "2026-12-09T10:04:12.795Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 981,
+                    "at": "2026-12-09T10:04:12.798Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 982,
+                    "at": "2026-12-09T10:04:12.800Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 983,
+                    "at": "2026-12-09T10:04:12.802Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 984,
+                    "at": "2026-12-09T10:04:12.804Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 985,
+                    "at": "2026-12-09T10:04:12.820Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 986,
+                    "at": "2026-12-09T10:04:12.822Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 987,
+                    "at": "2026-12-09T10:04:12.824Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 988,
+                    "at": "2026-12-09T10:04:12.826Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 989,
+                    "at": "2026-12-09T10:04:12.827Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 990,
+                    "at": "2026-12-09T10:04:12.910Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 991,
+                    "at": "2026-12-09T10:04:12.913Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 992,
+                    "at": "2026-12-09T10:04:12.915Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 993,
+                    "at": "2026-12-09T10:04:12.917Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 994,
+                    "at": "2026-12-09T10:04:12.919Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 995,
+                    "at": "2026-12-09T10:04:12.920Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 996,
+                    "at": "2026-12-09T10:04:12.940Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 997,
+                    "at": "2026-12-09T10:04:12.942Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 998,
+                    "at": "2026-12-09T10:04:12.944Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 999,
+                    "at": "2026-12-09T10:04:12.945Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1000,
+                    "at": "2026-12-09T10:04:12.946Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1001,
+                    "at": "2026-12-09T10:04:13.030Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1002,
+                    "at": "2026-12-09T10:04:13.035Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1003,
+                    "at": "2026-12-09T10:04:13.038Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1004,
+                    "at": "2026-12-09T10:04:13.041Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1005,
+                    "at": "2026-12-09T10:04:13.043Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1006,
+                    "at": "2026-12-09T10:04:13.045Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1007,
+                    "at": "2026-12-09T10:04:13.060Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1008,
+                    "at": "2026-12-09T10:04:13.062Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1009,
+                    "at": "2026-12-09T10:04:13.064Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1010,
+                    "at": "2026-12-09T10:04:13.065Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 03 5D 1E"
+                },
+                {
+                    "n": 1011,
+                    "at": "2026-12-09T10:04:13.067Z",
+                    "kind": "state",
+                    "state": "running",
+                    "elapsed": 0,
+                    "source": "estimated"
+                },
+                {
+                    "n": 1012,
+                    "at": "2026-12-09T10:04:13.068Z",
+                    "kind": "start",
+                    "state": "running"
+                },
+                {
+                    "n": 1013,
+                    "at": "2026-12-09T10:04:14.200Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 08 01 04 00 01 93 00 3E B8"
+                },
+                {
+                    "n": 1014,
+                    "at": "2026-12-09T10:04:14.202Z",
+                    "kind": "state",
+                    "state": "stopped",
+                    "elapsed": 1147,
+                    "source": "device"
+                },
+                {
+                    "n": 1015,
+                    "at": "2026-12-09T10:04:14.205Z",
+                    "kind": "stop",
+                    "time": 1147,
+                    "state": "stopped",
+                    "elapsed": 1147,
+                    "source": "device"
+                },
+                {
+                    "n": 1016,
+                    "at": "2026-12-09T10:04:14.350Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 07 D9 5E"
+                },
+                {
+                    "n": 1017,
+                    "at": "2026-12-09T10:04:14.353Z",
+                    "kind": "state",
+                    "state": "finished",
+                    "elapsed": 1147,
+                    "source": "device"
+                },
+                {
+                    "n": 1018,
+                    "at": "2026-12-09T10:04:27.040Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 08 01 05 00 01 93 00 6F 12"
+                },
+                {
+                    "n": 1019,
+                    "at": "2026-12-09T10:04:27.042Z",
+                    "kind": "state",
+                    "state": "idle",
+                    "elapsed": 0,
+                    "source": "device"
+                },
+                {
+                    "n": 1020,
+                    "at": "2026-12-09T10:04:27.460Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 02 7C 0E"
+                },
+                {
+                    "n": 1021,
+                    "at": "2026-12-09T10:04:27.463Z",
+                    "kind": "state",
+                    "state": "handsOff",
+                    "elapsed": null,
+                    "source": null
+                },
+                {
+                    "n": 1022,
+                    "at": "2026-12-09T10:04:28.662Z",
+                    "kind": "test.fail",
+                    "id": "early",
+                    "error": "Нет события state за 30 с"
+                },
+                {
+                    "n": 1023,
+                    "at": "2026-12-09T10:04:34.690Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 08 01 05 00 00 00 00 E7 68"
+                },
+                {
+                    "n": 1024,
+                    "at": "2026-12-09T10:04:34.693Z",
+                    "kind": "state",
+                    "state": "idle",
+                    "elapsed": 0,
+                    "source": "device"
+                },
+                {
+                    "n": 1025,
+                    "at": "2026-12-09T10:04:34.719Z",
+                    "kind": "test.pass",
+                    "id": "idle",
+                    "result": "idle, 0 мс"
+                },
+                {
+                    "n": 1026,
+                    "at": "2026-12-09T10:04:36.667Z",
+                    "kind": "test.pass",
+                    "id": "connect",
+                    "result": {
+                        "settings": false,
+                        "battery": false,
+                        "lighting": false,
+                        "records": false,
+                        "clock": false
+                    }
+                },
+                {
+                    "n": 1027,
+                    "at": "2026-12-09T10:04:58.480Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 08 01 05 00 00 00 00 E7 68"
+                },
+                {
+                    "n": 1028,
+                    "at": "2026-12-09T10:05:00.850Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 08 01 05 00 00 00 00 E7 68"
+                },
+                {
+                    "n": 1029,
+                    "at": "2026-12-09T10:05:01.900Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 08 01 05 00 00 00 00 E7 68"
+                },
+                {
+                    "n": 1030,
+                    "at": "2026-12-09T10:05:02.743Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 08 01 05 00 00 00 00 E7 68"
+                },
+                {
+                    "n": 1031,
+                    "at": "2026-12-09T10:05:04.182Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 08 01 05 00 00 00 00 E7 68"
+                },
+                {
+                    "n": 1032,
+                    "at": "2026-12-09T10:05:04.647Z",
+                    "kind": "test.skip",
+                    "id": "idle",
+                    "error": "Проверка остановлена пользователем"
+                },
+                {
+                    "n": 1033,
+                    "at": "2026-12-09T10:05:07.570Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 08 01 05 00 00 00 00 E7 68"
+                },
+                {
+                    "n": 1034,
+                    "at": "2026-12-09T10:05:08.440Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 08 01 05 00 00 00 00 E7 68"
+                },
+                {
+                    "n": 1035,
+                    "at": "2026-12-09T10:05:08.890Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 08 01 05 00 00 00 00 E7 68"
+                },
+                {
+                    "n": 1036,
+                    "at": "2026-12-09T10:05:10.180Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1037,
+                    "at": "2026-12-09T10:05:10.183Z",
+                    "kind": "state",
+                    "state": "ready",
+                    "elapsed": null,
+                    "source": null
+                },
+                {
+                    "n": 1038,
+                    "at": "2026-12-09T10:05:10.187Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1039,
+                    "at": "2026-12-09T10:05:10.189Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1040,
+                    "at": "2026-12-09T10:05:10.191Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1041,
+                    "at": "2026-12-09T10:05:10.193Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1042,
+                    "at": "2026-12-09T10:05:10.195Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1043,
+                    "at": "2026-12-09T10:05:10.240Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1044,
+                    "at": "2026-12-09T10:05:10.243Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1045,
+                    "at": "2026-12-09T10:05:10.245Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1046,
+                    "at": "2026-12-09T10:05:10.247Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1047,
+                    "at": "2026-12-09T10:05:10.300Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1048,
+                    "at": "2026-12-09T10:05:10.303Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1049,
+                    "at": "2026-12-09T10:05:10.304Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1050,
+                    "at": "2026-12-09T10:05:10.306Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1051,
+                    "at": "2026-12-09T10:05:10.308Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1052,
+                    "at": "2026-12-09T10:05:10.310Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1053,
+                    "at": "2026-12-09T10:05:10.330Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1054,
+                    "at": "2026-12-09T10:05:10.333Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1055,
+                    "at": "2026-12-09T10:05:10.334Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1056,
+                    "at": "2026-12-09T10:05:10.336Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1057,
+                    "at": "2026-12-09T10:05:10.420Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1058,
+                    "at": "2026-12-09T10:05:10.425Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1059,
+                    "at": "2026-12-09T10:05:10.427Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1060,
+                    "at": "2026-12-09T10:05:10.429Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1061,
+                    "at": "2026-12-09T10:05:10.430Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1062,
+                    "at": "2026-12-09T10:05:10.433Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1063,
+                    "at": "2026-12-09T10:05:10.450Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1064,
+                    "at": "2026-12-09T10:05:10.453Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1065,
+                    "at": "2026-12-09T10:05:10.454Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1066,
+                    "at": "2026-12-09T10:05:10.456Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1067,
+                    "at": "2026-12-09T10:05:10.540Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1068,
+                    "at": "2026-12-09T10:05:10.545Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1069,
+                    "at": "2026-12-09T10:05:10.547Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1070,
+                    "at": "2026-12-09T10:05:10.550Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1071,
+                    "at": "2026-12-09T10:05:10.551Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1072,
+                    "at": "2026-12-09T10:05:10.553Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1073,
+                    "at": "2026-12-09T10:05:10.570Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1074,
+                    "at": "2026-12-09T10:05:10.573Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1075,
+                    "at": "2026-12-09T10:05:10.575Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1076,
+                    "at": "2026-12-09T10:05:10.578Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 1077,
+                    "at": "2026-12-09T10:05:10.660Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 03 5D 1E"
+                },
+                {
+                    "n": 1078,
+                    "at": "2026-12-09T10:05:10.664Z",
+                    "kind": "state",
+                    "state": "running",
+                    "elapsed": 0,
+                    "source": "estimated"
+                },
+                {
+                    "n": 1079,
+                    "at": "2026-12-09T10:05:10.666Z",
+                    "kind": "start",
+                    "state": "running"
+                },
+                {
+                    "n": 1080,
+                    "at": "2026-12-09T10:05:11.350Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 08 01 04 00 00 C6 02 06 5E"
+                },
+                {
+                    "n": 1081,
+                    "at": "2026-12-09T10:05:11.353Z",
+                    "kind": "state",
+                    "state": "stopped",
+                    "elapsed": 710,
+                    "source": "device"
+                },
+                {
+                    "n": 1082,
+                    "at": "2026-12-09T10:05:11.355Z",
+                    "kind": "stop",
+                    "time": 710,
+                    "state": "stopped",
+                    "elapsed": 710,
+                    "source": "device"
+                },
+                {
+                    "n": 1083,
+                    "at": "2026-12-09T10:05:11.470Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 07 D9 5E"
+                },
+                {
+                    "n": 1084,
+                    "at": "2026-12-09T10:05:11.473Z",
+                    "kind": "state",
+                    "state": "finished",
+                    "elapsed": 710,
+                    "source": "device"
+                },
+                {
+                    "n": 1085,
+                    "at": "2026-12-09T10:05:12.670Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 08 01 05 00 00 C6 02 57 F4"
+                },
+                {
+                    "n": 1086,
+                    "at": "2026-12-09T10:05:12.673Z",
+                    "kind": "state",
+                    "state": "idle",
+                    "elapsed": 0,
+                    "source": "device"
+                },
+                {
+                    "n": 1087,
+                    "at": "2026-12-09T10:05:12.677Z",
+                    "kind": "test.fail",
+                    "id": "idle",
+                    "error": "В ходе проверки получен новый результат"
+                },
+                {
+                    "n": 1088,
+                    "at": "2026-12-09T10:05:20.641Z",
+                    "kind": "test.skip",
+                    "id": "recover",
+                    "error": "Проверка остановлена пользователем"
+                },
+                {
+                    "n": 1089,
+                    "at": "2026-12-09T10:05:23.680Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 08 01 05 00 00 00 00 E7 68"
+                },
+                {
+                    "n": 1090,
+                    "at": "2026-12-09T10:05:25.090Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 08 01 05 00 00 00 00 E7 68"
+                },
+                {
+                    "n": 1091,
+                    "at": "2026-12-09T10:05:27.700Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 08 01 05 00 00 00 00 E7 68"
+                },
+                {
+                    "n": 1092,
+                    "at": "2026-12-09T10:05:29.830Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 08 01 05 00 00 00 00 E7 68"
+                },
+                {
+                    "n": 1093,
+                    "at": "2026-12-09T10:05:31.423Z",
+                    "kind": "test.skip",
+                    "id": "idle",
+                    "error": "Проверка остановлена пользователем"
+                },
+                {
+                    "n": 1094,
+                    "at": "2026-12-09T10:05:47.248Z",
+                    "kind": "test.skip",
+                    "id": "low",
+                    "error": "Событие низкого заряда не наблюдалось; разряжать устройство специально не нужно"
+                },
+                {
+                    "n": 1095,
+                    "at": "2026-12-09T10:05:53.084Z",
+                    "kind": "state",
+                    "state": null,
+                    "elapsed": null,
+                    "source": null
+                },
+                {
+                    "n": 1096,
+                    "at": "2026-12-09T10:05:53.087Z",
+                    "kind": "connection",
+                    "state": "disconnected"
+                },
+                {
+                    "n": 1097,
+                    "at": "2026-12-09T10:05:53.090Z",
+                    "kind": "gatt.disconnect"
+                },
+                {
+                    "n": 1098,
+                    "at": "2026-12-09T10:05:57.093Z",
+                    "kind": "connection",
+                    "state": "connecting"
+                },
+                {
+                    "n": 1099,
+                    "at": "2026-12-09T10:05:57.097Z",
+                    "kind": "gatt.connect"
+                },
+                {
+                    "n": 1100,
+                    "at": "2026-12-09T10:05:57.101Z",
+                    "kind": "gatt.disconnect"
+                },
+                {
+                    "n": 1101,
+                    "at": "2026-12-09T10:05:57.104Z",
+                    "kind": "connection",
+                    "state": "disconnected"
+                },
+                {
+                    "n": 1102,
+                    "at": "2026-12-09T10:05:57.106Z",
+                    "kind": "test.fail",
+                    "id": "disconnect",
+                    "error": "Bluetooth Device is no longer in range."
+                }
+            ]
+        },
+        {
+            "id": "followup",
+            "source": "Pasted text(20261209-101848).txt",
+            "generation": 1,
+            "device": "GAN Smart Timer V1",
+            "partial": true,
+            "events": [
+                {
+                    "n": 250,
+                    "at": "2026-12-09T10:14:18.972Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 08 01 04 00 01 B5 00 7E 14"
+                },
+                {
+                    "n": 251,
+                    "at": "2026-12-09T10:14:18.972Z",
+                    "kind": "state",
+                    "state": "stopped",
+                    "elapsed": 1181,
+                    "source": "device"
+                },
+                {
+                    "n": 252,
+                    "at": "2026-12-09T10:14:18.972Z",
+                    "kind": "stop",
+                    "time": 1181,
+                    "state": "stopped",
+                    "elapsed": 1181,
+                    "source": "device"
+                },
+                {
+                    "n": 253,
+                    "at": "2026-12-09T10:14:19.122Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 07 D9 5E"
+                },
+                {
+                    "n": 254,
+                    "at": "2026-12-09T10:14:19.122Z",
+                    "kind": "state",
+                    "state": "finished",
+                    "elapsed": 1181,
+                    "source": "device"
+                },
+                {
+                    "n": 255,
+                    "at": "2026-12-09T10:14:19.335Z",
+                    "kind": "solve.observed",
+                    "states": ["ready", "running", "stopped", "finished"],
+                    "handsOn": false,
+                    "ready": true,
+                    "finished": true,
+                    "time": 1181
+                },
+                {
+                    "n": 256,
+                    "at": "2026-12-09T10:14:25.602Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 08 01 05 00 01 B5 00 2F BE"
+                },
+                {
+                    "n": 257,
+                    "at": "2026-12-09T10:14:25.602Z",
+                    "kind": "state",
+                    "state": "idle",
+                    "elapsed": 0,
+                    "source": "device"
+                },
+                {
+                    "n": 258,
+                    "at": "2026-12-09T10:14:26.562Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 259,
+                    "at": "2026-12-09T10:14:26.562Z",
+                    "kind": "state",
+                    "state": "ready",
+                    "elapsed": 0,
+                    "source": "device"
+                },
+                {
+                    "n": 260,
+                    "at": "2026-12-09T10:14:26.562Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 261,
+                    "at": "2026-12-09T10:14:26.563Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 262,
+                    "at": "2026-12-09T10:14:26.564Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 263,
+                    "at": "2026-12-09T10:14:26.569Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 264,
+                    "at": "2026-12-09T10:14:26.652Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 03 5D 1E"
+                },
+                {
+                    "n": 265,
+                    "at": "2026-12-09T10:14:26.652Z",
+                    "kind": "state",
+                    "state": "running",
+                    "elapsed": 0,
+                    "source": "estimated"
+                },
+                {
+                    "n": 266,
+                    "at": "2026-12-09T10:14:26.652Z",
+                    "kind": "start",
+                    "state": "running"
+                },
+                {
+                    "n": 267,
+                    "at": "2026-12-09T10:14:27.883Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 08 01 04 00 01 BA 00 40 04"
+                },
+                {
+                    "n": 268,
+                    "at": "2026-12-09T10:14:27.883Z",
+                    "kind": "state",
+                    "state": "stopped",
+                    "elapsed": 1186,
+                    "source": "device"
+                },
+                {
+                    "n": 269,
+                    "at": "2026-12-09T10:14:27.883Z",
+                    "kind": "stop",
+                    "time": 1186,
+                    "state": "stopped",
+                    "elapsed": 1186,
+                    "source": "device"
+                },
+                {
+                    "n": 270,
+                    "at": "2026-12-09T10:14:27.883Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 07 D9 5E"
+                },
+                {
+                    "n": 271,
+                    "at": "2026-12-09T10:14:27.883Z",
+                    "kind": "state",
+                    "state": "finished",
+                    "elapsed": 1186,
+                    "source": "device"
+                },
+                {
+                    "n": 272,
+                    "at": "2026-12-09T10:14:28.254Z",
+                    "kind": "solve.observed",
+                    "states": ["ready", "running", "stopped", "finished"],
+                    "handsOn": false,
+                    "ready": true,
+                    "finished": true,
+                    "time": 1186
+                },
+                {
+                    "n": 273,
+                    "at": "2026-12-09T10:14:33.180Z",
+                    "kind": "test.pass",
+                    "id": "repeat",
+                    "result": [1307, 1181, 1186]
+                },
+                {
+                    "n": 274,
+                    "at": "2026-12-09T10:14:35.066Z",
+                    "kind": "gatt.read",
+                    "characteristic": "0000fff2-0000-1000-8000-00805f9b34fb"
+                },
+                {
+                    "n": 275,
+                    "at": "2026-12-09T10:14:35.142Z",
+                    "kind": "gatt.read.reply",
+                    "characteristic": "0000fff2-0000-1000-8000-00805f9b34fb",
+                    "hex": "00 01 BA 00 00 01 B5 00 00 01 33 01 00 01 54 00"
+                },
+                {
+                    "n": 276,
+                    "at": "2026-12-09T10:14:35.143Z",
+                    "kind": "test.pass",
+                    "id": "recent",
+                    "result": {
+                        "recent": [1186, 1181, 1307, 1084],
+                        "expected": [1084, 1307, 1181, 1186]
+                    }
+                },
+                {
+                    "n": 277,
+                    "at": "2026-12-09T10:14:38.616Z",
+                    "kind": "gatt.read",
+                    "characteristic": "0000fff2-0000-1000-8000-00805f9b34fb"
+                },
+                {
+                    "n": 278,
+                    "at": "2026-12-09T10:14:38.652Z",
+                    "kind": "gatt.read.reply",
+                    "characteristic": "0000fff2-0000-1000-8000-00805f9b34fb",
+                    "hex": "00 01 BA 00 00 01 B5 00 00 01 33 01 00 01 54 00"
+                },
+                {
+                    "n": 279,
+                    "at": "2026-12-09T10:14:38.652Z",
+                    "kind": "gatt.read",
+                    "characteristic": "0000fff2-0000-1000-8000-00805f9b34fb"
+                },
+                {
+                    "n": 280,
+                    "at": "2026-12-09T10:14:38.712Z",
+                    "kind": "gatt.read.reply",
+                    "characteristic": "0000fff2-0000-1000-8000-00805f9b34fb",
+                    "hex": "00 01 BA 00 00 01 B5 00 00 01 33 01 00 01 54 00"
+                },
+                {
+                    "n": 281,
+                    "at": "2026-12-09T10:14:38.713Z",
+                    "kind": "test.pass",
+                    "id": "parallel",
+                    "result": {
+                        "recent": [1186, 1181, 1307, 1084],
+                        "recordCount": null
+                    }
+                },
+                {
+                    "n": 282,
+                    "at": "2026-12-09T10:14:41.671Z",
+                    "kind": "state",
+                    "state": null,
+                    "elapsed": null,
+                    "source": null
+                },
+                {
+                    "n": 283,
+                    "at": "2026-12-09T10:14:41.671Z",
+                    "kind": "connection",
+                    "state": "disconnected"
+                },
+                {
+                    "n": 284,
+                    "at": "2026-12-09T10:14:41.672Z",
+                    "kind": "gatt.disconnect"
+                },
+                {
+                    "n": 285,
+                    "at": "2026-12-09T10:14:51.397Z",
+                    "kind": "connection",
+                    "state": "connecting"
+                },
+                {
+                    "n": 286,
+                    "at": "2026-12-09T10:14:51.397Z",
+                    "kind": "gatt.connect"
+                },
+                {
+                    "n": 287,
+                    "at": "2026-12-09T10:14:51.766Z",
+                    "kind": "gatt.subscribe",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb"
+                },
+                {
+                    "n": 288,
+                    "at": "2026-12-09T10:14:51.972Z",
+                    "kind": "gatt.subscribed",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb"
+                },
+                {
+                    "n": 289,
+                    "at": "2026-12-09T10:14:51.972Z",
+                    "kind": "gatt.subscribe",
+                    "characteristic": "0000fff7-0000-1000-8000-00805f9b34fb"
+                },
+                {
+                    "n": 290,
+                    "at": "2026-12-09T10:14:51.977Z",
+                    "kind": "gatt.subscribe.error",
+                    "characteristic": "0000fff7-0000-1000-8000-00805f9b34fb",
+                    "error": "No Characteristics matching UUID 0000fff7-0000-1000-8000-00805f9b34fb found in Service with UUID 0000fff0-0000-1000-8000-00805f9b34fb."
+                },
+                {
+                    "n": 291,
+                    "at": "2026-12-09T10:14:51.977Z",
+                    "kind": "gatt.write",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 03 02 B2 C1",
+                    "response": true
+                },
+                {
+                    "n": 292,
+                    "at": "2026-12-09T10:14:52.122Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 08 03 01 00 02 B7 02 19 A3"
+                },
+                {
+                    "n": 293,
+                    "at": "2026-12-09T10:14:52.123Z",
+                    "kind": "connection",
+                    "state": "connected"
+                },
+                {
+                    "n": 294,
+                    "at": "2026-12-09T10:14:55.182Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 08 01 04 00 05 11 03 67 29"
+                },
+                {
+                    "n": 295,
+                    "at": "2026-12-09T10:14:55.182Z",
+                    "kind": "state",
+                    "state": "stopped",
+                    "elapsed": 5785,
+                    "source": "device"
+                },
+                {
+                    "n": 296,
+                    "at": "2026-12-09T10:14:55.182Z",
+                    "kind": "stop",
+                    "time": 5785,
+                    "state": "stopped",
+                    "elapsed": 5785,
+                    "source": "device"
+                },
+                {
+                    "n": 297,
+                    "at": "2026-12-09T10:14:55.272Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 07 D9 5E"
+                },
+                {
+                    "n": 298,
+                    "at": "2026-12-09T10:14:55.272Z",
+                    "kind": "state",
+                    "state": "finished",
+                    "elapsed": 5785,
+                    "source": "device"
+                },
+                {
+                    "n": 299,
+                    "at": "2026-12-09T10:15:01.785Z",
+                    "kind": "test.skip",
+                    "id": "running",
+                    "error": "Точный стоп получен, но начальный running не подтверждён этой прошивкой"
+                },
+                {
+                    "n": 300,
+                    "at": "2026-12-09T10:15:24.737Z",
+                    "kind": "gatt.lost"
+                },
+                {
+                    "n": 301,
+                    "at": "2026-12-09T10:15:24.737Z",
+                    "kind": "state",
+                    "state": null,
+                    "elapsed": null,
+                    "source": null
+                },
+                {
+                    "n": 302,
+                    "at": "2026-12-09T10:15:24.737Z",
+                    "kind": "connection",
+                    "state": "reconnecting"
+                },
+                {
+                    "n": 303,
+                    "at": "2026-12-09T10:15:24.738Z",
+                    "kind": "gatt.disconnect"
+                },
+                {
+                    "n": 304,
+                    "at": "2026-12-09T10:15:24.738Z",
+                    "kind": "gatt.connect"
+                },
+                {
+                    "n": 305,
+                    "at": "2026-12-09T10:15:26.356Z",
+                    "kind": "gatt.subscribe",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb"
+                },
+                {
+                    "n": 306,
+                    "at": "2026-12-09T10:15:26.532Z",
+                    "kind": "gatt.subscribed",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb"
+                },
+                {
+                    "n": 307,
+                    "at": "2026-12-09T10:15:26.532Z",
+                    "kind": "gatt.subscribe",
+                    "characteristic": "0000fff7-0000-1000-8000-00805f9b34fb"
+                },
+                {
+                    "n": 308,
+                    "at": "2026-12-09T10:15:26.537Z",
+                    "kind": "gatt.subscribe.error",
+                    "characteristic": "0000fff7-0000-1000-8000-00805f9b34fb",
+                    "error": "No Characteristics matching UUID 0000fff7-0000-1000-8000-00805f9b34fb found in Service with UUID 0000fff0-0000-1000-8000-00805f9b34fb."
+                },
+                {
+                    "n": 309,
+                    "at": "2026-12-09T10:15:26.537Z",
+                    "kind": "gatt.write",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 03 02 B2 C1",
+                    "response": true
+                },
+                {
+                    "n": 310,
+                    "at": "2026-12-09T10:15:26.652Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 03 00 00 00 00 00 F0 C0"
+                },
+                {
+                    "n": 311,
+                    "at": "2026-12-09T10:15:26.652Z",
+                    "kind": "connection",
+                    "state": "connected"
+                },
+                {
+                    "n": 312,
+                    "at": "2026-12-09T10:15:32.412Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 313,
+                    "at": "2026-12-09T10:15:32.413Z",
+                    "kind": "state",
+                    "state": "ready",
+                    "elapsed": null,
+                    "source": null
+                },
+                {
+                    "n": 314,
+                    "at": "2026-12-09T10:15:32.413Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 315,
+                    "at": "2026-12-09T10:15:32.442Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 316,
+                    "at": "2026-12-09T10:15:32.502Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 317,
+                    "at": "2026-12-09T10:15:32.507Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 318,
+                    "at": "2026-12-09T10:15:32.532Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 319,
+                    "at": "2026-12-09T10:15:32.532Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 320,
+                    "at": "2026-12-09T10:15:32.533Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 321,
+                    "at": "2026-12-09T10:15:32.534Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 322,
+                    "at": "2026-12-09T10:15:32.534Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 323,
+                    "at": "2026-12-09T10:15:32.535Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 324,
+                    "at": "2026-12-09T10:15:32.562Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 325,
+                    "at": "2026-12-09T10:15:32.623Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 326,
+                    "at": "2026-12-09T10:15:32.623Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 327,
+                    "at": "2026-12-09T10:15:32.653Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 328,
+                    "at": "2026-12-09T10:15:32.653Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 329,
+                    "at": "2026-12-09T10:15:32.657Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 330,
+                    "at": "2026-12-09T10:15:32.657Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 331,
+                    "at": "2026-12-09T10:15:32.657Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 332,
+                    "at": "2026-12-09T10:15:32.657Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 333,
+                    "at": "2026-12-09T10:15:32.682Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 334,
+                    "at": "2026-12-09T10:15:32.742Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 335,
+                    "at": "2026-12-09T10:15:32.742Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 336,
+                    "at": "2026-12-09T10:15:32.772Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 337,
+                    "at": "2026-12-09T10:15:32.772Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 338,
+                    "at": "2026-12-09T10:15:32.778Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 339,
+                    "at": "2026-12-09T10:15:32.778Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 340,
+                    "at": "2026-12-09T10:15:32.778Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 341,
+                    "at": "2026-12-09T10:15:32.778Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 342,
+                    "at": "2026-12-09T10:15:32.802Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 343,
+                    "at": "2026-12-09T10:15:32.863Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 344,
+                    "at": "2026-12-09T10:15:32.863Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 345,
+                    "at": "2026-12-09T10:15:32.893Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 346,
+                    "at": "2026-12-09T10:15:32.893Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 347,
+                    "at": "2026-12-09T10:15:32.893Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 348,
+                    "at": "2026-12-09T10:15:32.894Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 349,
+                    "at": "2026-12-09T10:15:32.894Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 350,
+                    "at": "2026-12-09T10:15:32.899Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 351,
+                    "at": "2026-12-09T10:15:32.922Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 352,
+                    "at": "2026-12-09T10:15:32.982Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 353,
+                    "at": "2026-12-09T10:15:32.983Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 354,
+                    "at": "2026-12-09T10:15:33.012Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 355,
+                    "at": "2026-12-09T10:15:33.013Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 356,
+                    "at": "2026-12-09T10:15:33.013Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 357,
+                    "at": "2026-12-09T10:15:33.014Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 358,
+                    "at": "2026-12-09T10:15:33.014Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 359,
+                    "at": "2026-12-09T10:15:33.015Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 360,
+                    "at": "2026-12-09T10:15:33.042Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 361,
+                    "at": "2026-12-09T10:15:33.104Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 362,
+                    "at": "2026-12-09T10:15:33.108Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 363,
+                    "at": "2026-12-09T10:15:33.132Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 364,
+                    "at": "2026-12-09T10:15:33.133Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 365,
+                    "at": "2026-12-09T10:15:33.135Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 366,
+                    "at": "2026-12-09T10:15:33.135Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 367,
+                    "at": "2026-12-09T10:15:33.135Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 368,
+                    "at": "2026-12-09T10:15:33.136Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 369,
+                    "at": "2026-12-09T10:15:33.162Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 370,
+                    "at": "2026-12-09T10:15:33.222Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 371,
+                    "at": "2026-12-09T10:15:33.222Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 372,
+                    "at": "2026-12-09T10:15:33.253Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 373,
+                    "at": "2026-12-09T10:15:33.253Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 374,
+                    "at": "2026-12-09T10:15:33.258Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 375,
+                    "at": "2026-12-09T10:15:33.258Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 376,
+                    "at": "2026-12-09T10:15:33.258Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 377,
+                    "at": "2026-12-09T10:15:33.258Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 378,
+                    "at": "2026-12-09T10:15:33.282Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 379,
+                    "at": "2026-12-09T10:15:33.343Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 380,
+                    "at": "2026-12-09T10:15:33.343Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 381,
+                    "at": "2026-12-09T10:15:33.372Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 382,
+                    "at": "2026-12-09T10:15:33.373Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 383,
+                    "at": "2026-12-09T10:15:33.377Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 384,
+                    "at": "2026-12-09T10:15:33.377Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 385,
+                    "at": "2026-12-09T10:15:33.378Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 386,
+                    "at": "2026-12-09T10:15:33.378Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 387,
+                    "at": "2026-12-09T10:15:33.402Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 388,
+                    "at": "2026-12-09T10:15:33.462Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 389,
+                    "at": "2026-12-09T10:15:33.462Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 390,
+                    "at": "2026-12-09T10:15:33.492Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 391,
+                    "at": "2026-12-09T10:15:33.492Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 392,
+                    "at": "2026-12-09T10:15:33.493Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 03 5D 1E"
+                },
+                {
+                    "n": 393,
+                    "at": "2026-12-09T10:15:33.493Z",
+                    "kind": "state",
+                    "state": "running",
+                    "elapsed": 0,
+                    "source": "estimated"
+                },
+                {
+                    "n": 394,
+                    "at": "2026-12-09T10:15:33.493Z",
+                    "kind": "start",
+                    "state": "running"
+                },
+                {
+                    "n": 395,
+                    "at": "2026-12-09T10:15:34.812Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 08 01 04 00 01 38 01 9B 69"
+                },
+                {
+                    "n": 396,
+                    "at": "2026-12-09T10:15:34.812Z",
+                    "kind": "state",
+                    "state": "stopped",
+                    "elapsed": 1312,
+                    "source": "device"
+                },
+                {
+                    "n": 397,
+                    "at": "2026-12-09T10:15:34.812Z",
+                    "kind": "stop",
+                    "time": 1312,
+                    "state": "stopped",
+                    "elapsed": 1312,
+                    "source": "device"
+                },
+                {
+                    "n": 398,
+                    "at": "2026-12-09T10:15:35.022Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 07 D9 5E"
+                },
+                {
+                    "n": 399,
+                    "at": "2026-12-09T10:15:35.022Z",
+                    "kind": "state",
+                    "state": "finished",
+                    "elapsed": 1312,
+                    "source": "device"
+                },
+                {
+                    "n": 400,
+                    "at": "2026-12-09T10:15:35.183Z",
+                    "kind": "solve.observed",
+                    "states": ["ready", "running", "stopped", "finished"],
+                    "handsOn": false,
+                    "ready": true,
+                    "finished": true,
+                    "time": 1312
+                },
+                {
+                    "n": 401,
+                    "at": "2026-12-09T10:15:38.979Z",
+                    "kind": "test.pass",
+                    "id": "recover",
+                    "result": {
+                        "transitions": ["reconnecting", "connected"],
+                        "nextSolve": 1312
+                    }
+                },
+                {
+                    "n": 402,
+                    "at": "2026-12-09T10:18:15.655Z",
+                    "kind": "state",
+                    "state": null,
+                    "elapsed": null,
+                    "source": null
+                },
+                {
+                    "n": 403,
+                    "at": "2026-12-09T10:18:15.655Z",
+                    "kind": "connection",
+                    "state": "disconnected"
+                },
+                {
+                    "n": 404,
+                    "at": "2026-12-09T10:18:15.655Z",
+                    "kind": "gatt.disconnect"
+                },
+                {
+                    "n": 405,
+                    "at": "2026-12-09T10:18:30.860Z",
+                    "kind": "connection",
+                    "state": "connecting"
+                },
+                {
+                    "n": 406,
+                    "at": "2026-12-09T10:18:30.861Z",
+                    "kind": "gatt.connect"
+                },
+                {
+                    "n": 407,
+                    "at": "2026-12-09T10:18:30.869Z",
+                    "kind": "gatt.disconnect"
+                },
+                {
+                    "n": 408,
+                    "at": "2026-12-09T10:18:30.869Z",
+                    "kind": "connection",
+                    "state": "disconnected"
+                },
+                {
+                    "n": 409,
+                    "at": "2026-12-09T10:18:30.869Z",
+                    "kind": "test.skip",
+                    "id": "disconnect",
+                    "error": "Отключение подтверждено. Повторное подключение недоступно: Bluetooth Device is no longer in range.. Разбудите таймер и выберите его заново."
+                }
+            ]
+        },
+        {
+            "id": "confirmed",
+            "source": "Pasted text(20261209-102451).txt",
+            "generation": 1,
+            "device": "GAN Smart Timer V1",
+            "partial": true,
+            "events": [
+                {
+                    "n": 453,
+                    "at": "2026-12-09T10:23:59.057Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 454,
+                    "at": "2026-12-09T10:23:59.057Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 455,
+                    "at": "2026-12-09T10:23:59.057Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 456,
+                    "at": "2026-12-09T10:23:59.057Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 457,
+                    "at": "2026-12-09T10:23:59.083Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 458,
+                    "at": "2026-12-09T10:23:59.083Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 459,
+                    "at": "2026-12-09T10:23:59.087Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 460,
+                    "at": "2026-12-09T10:23:59.087Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 461,
+                    "at": "2026-12-09T10:23:59.087Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 462,
+                    "at": "2026-12-09T10:23:59.173Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 463,
+                    "at": "2026-12-09T10:23:59.173Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 464,
+                    "at": "2026-12-09T10:23:59.174Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 465,
+                    "at": "2026-12-09T10:23:59.178Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 466,
+                    "at": "2026-12-09T10:23:59.178Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 467,
+                    "at": "2026-12-09T10:23:59.178Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 468,
+                    "at": "2026-12-09T10:23:59.203Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 469,
+                    "at": "2026-12-09T10:23:59.207Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 470,
+                    "at": "2026-12-09T10:23:59.207Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 471,
+                    "at": "2026-12-09T10:23:59.207Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 472,
+                    "at": "2026-12-09T10:23:59.231Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 473,
+                    "at": "2026-12-09T10:23:59.293Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 474,
+                    "at": "2026-12-09T10:23:59.293Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 475,
+                    "at": "2026-12-09T10:23:59.297Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 476,
+                    "at": "2026-12-09T10:23:59.297Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 477,
+                    "at": "2026-12-09T10:23:59.297Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 478,
+                    "at": "2026-12-09T10:23:59.297Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 479,
+                    "at": "2026-12-09T10:23:59.323Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 480,
+                    "at": "2026-12-09T10:23:59.323Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 481,
+                    "at": "2026-12-09T10:23:59.324Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 482,
+                    "at": "2026-12-09T10:23:59.324Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 483,
+                    "at": "2026-12-09T10:23:59.328Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 484,
+                    "at": "2026-12-09T10:23:59.413Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 485,
+                    "at": "2026-12-09T10:23:59.413Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 486,
+                    "at": "2026-12-09T10:23:59.417Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 487,
+                    "at": "2026-12-09T10:23:59.417Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 488,
+                    "at": "2026-12-09T10:23:59.417Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 489,
+                    "at": "2026-12-09T10:23:59.417Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 490,
+                    "at": "2026-12-09T10:23:59.473Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 491,
+                    "at": "2026-12-09T10:23:59.473Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 492,
+                    "at": "2026-12-09T10:23:59.474Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 493,
+                    "at": "2026-12-09T10:23:59.474Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 494,
+                    "at": "2026-12-09T10:23:59.478Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 495,
+                    "at": "2026-12-09T10:23:59.533Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 496,
+                    "at": "2026-12-09T10:23:59.536Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 497,
+                    "at": "2026-12-09T10:23:59.536Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 498,
+                    "at": "2026-12-09T10:23:59.536Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 499,
+                    "at": "2026-12-09T10:23:59.536Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 500,
+                    "at": "2026-12-09T10:23:59.536Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 501,
+                    "at": "2026-12-09T10:23:59.593Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 502,
+                    "at": "2026-12-09T10:23:59.593Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 503,
+                    "at": "2026-12-09T10:23:59.597Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 504,
+                    "at": "2026-12-09T10:23:59.597Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 505,
+                    "at": "2026-12-09T10:23:59.597Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 506,
+                    "at": "2026-12-09T10:23:59.653Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 507,
+                    "at": "2026-12-09T10:23:59.653Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 508,
+                    "at": "2026-12-09T10:23:59.657Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 509,
+                    "at": "2026-12-09T10:23:59.657Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 510,
+                    "at": "2026-12-09T10:23:59.657Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 511,
+                    "at": "2026-12-09T10:23:59.657Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 512,
+                    "at": "2026-12-09T10:23:59.683Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 513,
+                    "at": "2026-12-09T10:23:59.683Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 514,
+                    "at": "2026-12-09T10:23:59.687Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 515,
+                    "at": "2026-12-09T10:23:59.687Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 516,
+                    "at": "2026-12-09T10:23:59.687Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 517,
+                    "at": "2026-12-09T10:23:59.773Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 518,
+                    "at": "2026-12-09T10:23:59.773Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 519,
+                    "at": "2026-12-09T10:23:59.774Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 520,
+                    "at": "2026-12-09T10:23:59.774Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 521,
+                    "at": "2026-12-09T10:23:59.779Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 522,
+                    "at": "2026-12-09T10:23:59.779Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 523,
+                    "at": "2026-12-09T10:23:59.803Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 524,
+                    "at": "2026-12-09T10:23:59.803Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 525,
+                    "at": "2026-12-09T10:23:59.805Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 526,
+                    "at": "2026-12-09T10:23:59.805Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 527,
+                    "at": "2026-12-09T10:23:59.806Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 528,
+                    "at": "2026-12-09T10:23:59.893Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 529,
+                    "at": "2026-12-09T10:23:59.893Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 530,
+                    "at": "2026-12-09T10:23:59.897Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 531,
+                    "at": "2026-12-09T10:23:59.897Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 532,
+                    "at": "2026-12-09T10:23:59.897Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 533,
+                    "at": "2026-12-09T10:23:59.897Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 534,
+                    "at": "2026-12-09T10:23:59.923Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 535,
+                    "at": "2026-12-09T10:23:59.923Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 536,
+                    "at": "2026-12-09T10:23:59.924Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 537,
+                    "at": "2026-12-09T10:23:59.924Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 538,
+                    "at": "2026-12-09T10:23:59.925Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 539,
+                    "at": "2026-12-09T10:24:00.013Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 540,
+                    "at": "2026-12-09T10:24:00.013Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 541,
+                    "at": "2026-12-09T10:24:00.017Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 542,
+                    "at": "2026-12-09T10:24:00.021Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 543,
+                    "at": "2026-12-09T10:24:00.021Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 544,
+                    "at": "2026-12-09T10:24:00.021Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 545,
+                    "at": "2026-12-09T10:24:00.043Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 546,
+                    "at": "2026-12-09T10:24:00.046Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 547,
+                    "at": "2026-12-09T10:24:00.046Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 548,
+                    "at": "2026-12-09T10:24:00.046Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 549,
+                    "at": "2026-12-09T10:24:00.060Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 550,
+                    "at": "2026-12-09T10:24:00.133Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 551,
+                    "at": "2026-12-09T10:24:00.136Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 552,
+                    "at": "2026-12-09T10:24:00.139Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 553,
+                    "at": "2026-12-09T10:24:00.139Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 554,
+                    "at": "2026-12-09T10:24:00.139Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 555,
+                    "at": "2026-12-09T10:24:00.139Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 556,
+                    "at": "2026-12-09T10:24:00.163Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 557,
+                    "at": "2026-12-09T10:24:00.165Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 558,
+                    "at": "2026-12-09T10:24:00.165Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 559,
+                    "at": "2026-12-09T10:24:00.165Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 560,
+                    "at": "2026-12-09T10:24:00.182Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 561,
+                    "at": "2026-12-09T10:24:00.253Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 562,
+                    "at": "2026-12-09T10:24:00.253Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 563,
+                    "at": "2026-12-09T10:24:00.255Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 564,
+                    "at": "2026-12-09T10:24:00.255Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 565,
+                    "at": "2026-12-09T10:24:00.256Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 566,
+                    "at": "2026-12-09T10:24:00.256Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 567,
+                    "at": "2026-12-09T10:24:00.283Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 568,
+                    "at": "2026-12-09T10:24:00.283Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 569,
+                    "at": "2026-12-09T10:24:00.287Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 570,
+                    "at": "2026-12-09T10:24:00.287Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 571,
+                    "at": "2026-12-09T10:24:00.311Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 572,
+                    "at": "2026-12-09T10:24:00.373Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 573,
+                    "at": "2026-12-09T10:24:00.374Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 574,
+                    "at": "2026-12-09T10:24:00.378Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 575,
+                    "at": "2026-12-09T10:24:00.381Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 576,
+                    "at": "2026-12-09T10:24:00.401Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 577,
+                    "at": "2026-12-09T10:24:00.404Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 578,
+                    "at": "2026-12-09T10:24:00.404Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 579,
+                    "at": "2026-12-09T10:24:00.404Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 580,
+                    "at": "2026-12-09T10:24:00.405Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 581,
+                    "at": "2026-12-09T10:24:00.405Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 582,
+                    "at": "2026-12-09T10:24:00.406Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 01 1F 3E"
+                },
+                {
+                    "n": 583,
+                    "at": "2026-12-09T10:24:00.493Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 03 5D 1E"
+                },
+                {
+                    "n": 584,
+                    "at": "2026-12-09T10:24:00.493Z",
+                    "kind": "state",
+                    "state": "running",
+                    "elapsed": 0,
+                    "source": "estimated"
+                },
+                {
+                    "n": 585,
+                    "at": "2026-12-09T10:24:00.493Z",
+                    "kind": "start",
+                    "state": "running"
+                },
+                {
+                    "n": 586,
+                    "at": "2026-12-09T10:24:03.553Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 08 01 04 00 03 4D 00 76 E0"
+                },
+                {
+                    "n": 587,
+                    "at": "2026-12-09T10:24:03.553Z",
+                    "kind": "state",
+                    "state": "stopped",
+                    "elapsed": 3077,
+                    "source": "device"
+                },
+                {
+                    "n": 588,
+                    "at": "2026-12-09T10:24:03.553Z",
+                    "kind": "stop",
+                    "time": 3077,
+                    "state": "stopped",
+                    "elapsed": 3077,
+                    "source": "device"
+                },
+                {
+                    "n": 589,
+                    "at": "2026-12-09T10:24:03.673Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 01 07 D9 5E"
+                },
+                {
+                    "n": 590,
+                    "at": "2026-12-09T10:24:03.673Z",
+                    "kind": "state",
+                    "state": "finished",
+                    "elapsed": 3077,
+                    "source": "device"
+                },
+                {
+                    "n": 591,
+                    "at": "2026-12-09T10:24:03.908Z",
+                    "kind": "solve.observed",
+                    "states": ["ready", "running", "stopped", "finished"],
+                    "handsOn": false,
+                    "ready": true,
+                    "finished": true,
+                    "time": 3077
+                },
+                {
+                    "n": 592,
+                    "at": "2026-12-09T10:24:07.990Z",
+                    "kind": "test.pass",
+                    "id": "recover",
+                    "result": {
+                        "transitions": ["reconnecting", "connected"],
+                        "nextSolve": 3077
+                    }
+                },
+                {
+                    "n": 593,
+                    "at": "2026-12-09T10:24:09.559Z",
+                    "kind": "state",
+                    "state": null,
+                    "elapsed": null,
+                    "source": null
+                },
+                {
+                    "n": 594,
+                    "at": "2026-12-09T10:24:09.559Z",
+                    "kind": "connection",
+                    "state": "disconnected"
+                },
+                {
+                    "n": 595,
+                    "at": "2026-12-09T10:24:09.560Z",
+                    "kind": "gatt.disconnect"
+                },
+                {
+                    "n": 596,
+                    "at": "2026-12-09T10:24:23.880Z",
+                    "kind": "connection",
+                    "state": "connecting"
+                },
+                {
+                    "n": 597,
+                    "at": "2026-12-09T10:24:23.880Z",
+                    "kind": "gatt.connect"
+                },
+                {
+                    "n": 598,
+                    "at": "2026-12-09T10:24:23.886Z",
+                    "kind": "gatt.disconnect"
+                },
+                {
+                    "n": 599,
+                    "at": "2026-12-09T10:24:23.887Z",
+                    "kind": "connection",
+                    "state": "disconnected"
+                },
+                {
+                    "n": 600,
+                    "at": "2026-12-09T10:24:23.887Z",
+                    "kind": "test.reconnect.error",
+                    "message": "Bluetooth Device is no longer in range."
+                },
+                {
+                    "n": 601,
+                    "at": "2026-12-09T10:24:32.655Z",
+                    "kind": "connection",
+                    "state": "connecting"
+                },
+                {
+                    "n": 602,
+                    "at": "2026-12-09T10:24:32.655Z",
+                    "kind": "gatt.connect"
+                },
+                {
+                    "n": 603,
+                    "at": "2026-12-09T10:24:33.105Z",
+                    "kind": "gatt.subscribe",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb"
+                },
+                {
+                    "n": 604,
+                    "at": "2026-12-09T10:24:33.283Z",
+                    "kind": "gatt.subscribed",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb"
+                },
+                {
+                    "n": 605,
+                    "at": "2026-12-09T10:24:33.283Z",
+                    "kind": "gatt.subscribe",
+                    "characteristic": "0000fff7-0000-1000-8000-00805f9b34fb"
+                },
+                {
+                    "n": 606,
+                    "at": "2026-12-09T10:24:33.285Z",
+                    "kind": "gatt.subscribe.error",
+                    "characteristic": "0000fff7-0000-1000-8000-00805f9b34fb",
+                    "error": "No Characteristics matching UUID 0000fff7-0000-1000-8000-00805f9b34fb found in Service with UUID 0000fff0-0000-1000-8000-00805f9b34fb."
+                },
+                {
+                    "n": 607,
+                    "at": "2026-12-09T10:24:33.285Z",
+                    "kind": "gatt.write",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 03 02 B2 C1",
+                    "response": true
+                },
+                {
+                    "n": 608,
+                    "at": "2026-12-09T10:24:33.403Z",
+                    "kind": "gatt.notify",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "hex": "FE 04 03 00 00 00 00 00 F0 C0"
+                },
+                {
+                    "n": 609,
+                    "at": "2026-12-09T10:24:33.404Z",
+                    "kind": "gatt.write.error",
+                    "characteristic": "0000fff5-0000-1000-8000-00805f9b34fb",
+                    "error": "GATT operation failed for unknown reason.",
+                    "errorName": "NotSupportedError"
+                },
+                {
+                    "n": 610,
+                    "at": "2026-12-09T10:24:33.404Z",
+                    "kind": "connection",
+                    "state": "connected"
+                },
+                {
+                    "n": 611,
+                    "at": "2026-12-09T10:24:33.404Z",
+                    "kind": "test.pass",
+                    "id": "disconnect",
+                    "result": {
+                        "disconnected": true,
+                        "noStaleEvents": true,
+                        "reconnect": "reselected-device"
+                    }
+                },
+                {
+                    "n": 612,
+                    "at": "2026-12-09T10:24:38.269Z",
+                    "kind": "test.skip",
+                    "id": "low",
+                    "error": "Событие низкого заряда не наблюдалось; разряжать устройство специально не нужно"
+                }
+            ]
+        }
+    ]
+}

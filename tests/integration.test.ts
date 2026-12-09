@@ -1,6 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { GanCube } from '../src/cube/cube.js';
-import { GanGen4Protocol } from '../src/cube/protocols/gen4.js';
+import { GanCube3x3V4 } from '../src/cube/cube.js';
 import { applyMove, solvedState } from '../src/cube/state/common.js';
 import type { CubeMove, CubeState } from '../src/cube/types.js';
 import type { BleTransport } from '../src/transport/transport.js';
@@ -15,7 +14,7 @@ import {
     tlv,
 } from './protocol-fixture.js';
 
-const cubes: GanCube<'3x3'>[] = [];
+const cubes: GanCube3x3V4[] = [];
 function connection() {
     const ble = new FakeBle(4);
     const disconnected = new Set<() => void>();
@@ -26,6 +25,7 @@ function connection() {
             await ble.connect();
         },
         disconnect: () => ble.disconnect(),
+        hasCharacteristic: (...args) => ble.hasCharacteristic(...args),
         read: () => ble.read(),
         write: (...args) => ble.write(...args),
         subscribe: (...args) => ble.subscribe(...args),
@@ -36,7 +36,7 @@ function connection() {
             };
         },
     };
-    const cube = new GanCube(transport, new GanGen4Protocol('3x3', MAC));
+    const cube = new GanCube3x3V4(transport, MAC, { gyroscope: true });
     cubes.push(cube);
     return {
         cube,
@@ -63,7 +63,7 @@ afterEach(async () => {
     vi.useRealTimers();
 });
 
-describe('GanCube with the real encrypted Gen4 protocol', () => {
+describe('GanCube3x3V4 with the real encrypted Gen4 protocol', () => {
     it('keeps a move newer than the initial snapshot and emits no fictitious initial movement', async () => {
         const { cube, ble } = connection();
         let stateRequests = 0;

@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { GanCube } from '../src/cube/cube.js';
+import { CubeCore as GanCube } from '../src/cube/core.js';
 import type { GanProtocol, ProtocolEvent } from '../src/cube/protocols/protocol.js';
 import { applyMove, solvedState } from '../src/cube/state/common.js';
 import type { CubeMove, CubeState, Puzzle } from '../src/cube/types.js';
@@ -12,6 +12,7 @@ class Transport implements BleTransport {
     disconnect = vi.fn(async (): Promise<void> => {
         this.drop();
     });
+    hasCharacteristic = vi.fn(async () => false);
     read = vi.fn(async (): Promise<Uint8Array> => new Uint8Array());
     write = vi.fn(async (): Promise<void> => {});
     subscribe = vi.fn(async (): Promise<Unsubscribe> => () => {});
@@ -506,4 +507,14 @@ describe('GanCube battery', () => {
         expect(cube.battery).toBe(75);
         await cube.disconnect();
     });
+});
+
+it('does not send an unsupported reset through the internal core', async () => {
+    const { cube, protocol } = fixture();
+    Object.assign(protocol, { resetSupported: false });
+    await cube.connect();
+    await expect(cube.resetState()).rejects.toThrow('resetState');
+    expect(protocol.resetState).not.toHaveBeenCalled();
+    expect(cube.connectionState).toBe('connected');
+    await cube.disconnect();
 });
