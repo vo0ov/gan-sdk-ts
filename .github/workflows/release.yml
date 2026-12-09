@@ -4,6 +4,11 @@ on:
     release:
         types: [published]
     workflow_dispatch:
+        inputs:
+            release_tag:
+                description: 'Published GitHub Release tag to retry (empty: check only)'
+                type: string
+                required: false
 
 permissions:
     contents: read
@@ -15,39 +20,69 @@ concurrency:
 jobs:
     validate:
         runs-on: ubuntu-latest
+        outputs:
+            release_tag: ${{ steps.release.outputs.release_tag }}
+            source_sha: ${{ steps.release.outputs.source_sha }}
+            prerelease: ${{ steps.release.outputs.prerelease }}
         steps:
             - uses: actions/checkout@v4
               with:
                   fetch-depth: 0
                   persist-credentials: false
-            - name: Validate published release
-              if: github.event_name == 'release'
+            - name: Validate release source
+              id: release
               env:
-                  RELEASE_TAG: ${{ github.event.release.tag_name }}
+                  RELEASE_TAG: ${{ github.event.release.tag_name || inputs.release_tag || '' }}
+                  GH_TOKEN: ${{ github.token }}
               run: |
                   set -euo pipefail
-                  if [[ "$GITHUB_REPOSITORY" != "vo0ov/gan-sdk-ts" || "$GITHUB_REF" != "refs/tags/$RELEASE_TAG" ]]; then
-                      echo "::error::Expected a release tag in vo0ov/gan-sdk-ts"
+                  if [[ -z "$RELEASE_TAG" ]]; then
+                      [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]
+                      echo "source_sha=$GITHUB_SHA" >> "$GITHUB_OUTPUT"
+                      exit 0
+                  fi
+                  if [[ "$GITHUB_REPOSITORY" != "vo0ov/gan-sdk-ts" ]]; then
+                      echo "::error::Unexpected release repository"
                       exit 1
                   fi
-                  if ! git merge-base --is-ancestor "$GITHUB_SHA" refs/remotes/origin/main; then
+                  if [[ "$GITHUB_EVENT_NAME" == release ]]; then
+                      [[ "$GITHUB_REF" == "refs/tags/$RELEASE_TAG" ]]
+                  else
+                      [[ "$GITHUB_EVENT_NAME" == workflow_dispatch && "$GITHUB_REF" == refs/heads/main ]]
+                  fi
+                  source_sha=$(git rev-parse --verify "refs/tags/$RELEASE_TAG^{commit}")
+                  if [[ "$GITHUB_EVENT_NAME" == release ]]; then
+                      [[ "$GITHUB_SHA" == "$source_sha" ]]
+                  fi
+                  if ! git merge-base --is-ancestor "$source_sha" refs/remotes/origin/main; then
                       echo "::error::The release commit must belong to main"
                       exit 1
                   fi
-                  version=$(node -p 'require("./package.json").version')
+                  version=$(git show "$source_sha:package.json" | node -p 'JSON.parse(require("node:fs").readFileSync(0, "utf8")).version')
                   if [[ "$RELEASE_TAG" != "v$version" ]]; then
                       echo "::error::Release tag must match package.json (v$version)"
                       exit 1
                   fi
+                  release=$(gh release view "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --json tagName,isDraft,isPrerelease)
+                  prerelease=$(RELEASE_TAG="$RELEASE_TAG" node -e '
+                      const release = JSON.parse(require("node:fs").readFileSync(0, "utf8"));
+                      if (release.tagName !== process.env.RELEASE_TAG || release.isDraft !== false || typeof release.isPrerelease !== "boolean")
+                          throw new Error("Expected a published GitHub Release");
+                      console.log(release.isPrerelease);
+                  ' <<< "$release")
+                  echo "release_tag=$RELEASE_TAG" >> "$GITHUB_OUTPUT"
+                  echo "source_sha=$source_sha" >> "$GITHUB_OUTPUT"
+                  echo "prerelease=$prerelease" >> "$GITHUB_OUTPUT"
     verify:
         needs: validate
         uses: ./.github/workflows/ci.yml
         with:
             release-build: true
+            source-ref: ${{ needs.validate.outputs.source_sha }}
 
     publish:
-        if: github.event_name == 'release' && github.event.action == 'published'
-        needs: verify
+        if: needs.validate.outputs.release_tag != ''
+        needs: [validate, verify]
         runs-on: ubuntu-latest
         permissions:
             contents: read
@@ -65,8 +100,8 @@ jobs:
             - name: Validate verified package
               id: package
               env:
-                  RELEASE_TAG: ${{ github.event.release.tag_name }}
-                  IS_PRERELEASE: ${{ github.event.release.prerelease }}
+                  RELEASE_TAG: ${{ needs.validate.outputs.release_tag }}
+                  IS_PRERELEASE: ${{ needs.validate.outputs.prerelease }}
               run: |
                   set -euo pipefail
                   shopt -s nullglob
@@ -75,7 +110,7 @@ jobs:
                       echo "::error::Expected exactly one verified npm archive"
                       exit 1
                   fi
-                  archive="${archives[0]}"
+                  archive=$(realpath "${archives[0]}")
                   tar -xOf "$archive" package/package.json | node --input-type=module -e '
                       import { readFileSync } from "node:fs";
                       const pkg = JSON.parse(readFileSync(0, "utf8"));
@@ -105,7 +140,7 @@ jobs:
                   echo "archive=$archive" >> "$GITHUB_OUTPUT"
                   echo "dist_tag=$dist_tag" >> "$GITHUB_OUTPUT"
             - name: Verify existing first release
-              if: github.event.release.tag_name == 'v1.0.0'
+              if: needs.validate.outputs.release_tag == 'v1.0.0'
               env:
                   ARCHIVE: ${{ steps.package.outputs.archive }}
               run: |
@@ -125,7 +160,7 @@ jobs:
                   diff -qr -x README.md "$tmp/published/package" "$tmp/local/package"
                   echo "gan-sdk@1.0.0 is already published; package contents match except updated README. No republish." >> "$GITHUB_STEP_SUMMARY"
             - name: Publish package through trusted publishing
-              if: github.event.release.tag_name != 'v1.0.0'
+              if: needs.validate.outputs.release_tag != 'v1.0.0'
               env:
                   ARCHIVE: ${{ steps.package.outputs.archive }}
                   DIST_TAG: ${{ steps.package.outputs.dist_tag }}
