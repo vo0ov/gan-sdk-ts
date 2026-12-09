@@ -1,4 +1,5 @@
-import { abortError, delay, withDeadline } from '../internal/connection.js';
+import { delay, withDeadline } from '../internal/connection.js';
+import { abortError } from '../internal/errors.js';
 import { Signal } from '../internal/signal.js';
 import type { BleTransport } from '../transport/transport.js';
 import type { ConnectionState, Unsubscribe } from '../types.js';
@@ -259,7 +260,7 @@ export class TimerCore implements SmartTimerV2 {
         const before = this.#state;
         if (event.type === 'current') {
             if (before !== null && before !== 'running') return;
-            if (event.time !== null) this.#timing = { time: event.time, at: performance.now() };
+            if (event.time !== null) this.#advanceRunningTime(event.time);
             this.#setState('running');
             return;
         }
@@ -267,11 +268,13 @@ export class TimerCore implements SmartTimerV2 {
         let stop: number | null = null;
         const state = event.state;
         if (state === 'running') {
-            if (event.time !== null || before !== 'running') {
+            if (before !== 'running') {
                 this.#timing = {
                     time: event.time ?? 0,
                     at: performance.now(),
                 };
+            } else if (event.time !== null) {
+                this.#advanceRunningTime(event.time);
             }
             start = before !== 'running';
             this.#reportedStop = false;
@@ -294,6 +297,10 @@ export class TimerCore implements SmartTimerV2 {
         if (start) this.#starts.emit(undefined);
         if (stop !== null) this.#stops.emit(stop);
         if (state === 'idle') this.#buttons.emit(undefined);
+    }
+
+    #advanceRunningTime(time: number): void {
+        if (time > (this.elapsed ?? -1)) this.#timing = { time, at: performance.now() };
     }
 
     #recover(previous: Connection): void {

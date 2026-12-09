@@ -5,7 +5,8 @@ const upper: readonly RobotMove[] = ['F', 'B', 'R2', 'L2', "B'", "F'"];
 const upperInverse: readonly RobotMove[] = ['F', 'B', 'L2', 'R2', "B'", "F'"];
 const upperDouble: readonly RobotMove[] = ['B2', 'L2', 'R2', 'F2', 'D2', 'B2', 'L2', 'R2', 'F2'];
 
-export function validateMove(move: string): asserts move is Move {
+export function validateMove(move: unknown): asserts move is Move {
+    if (typeof move !== 'string') throw new TypeError('Invalid robot move: expected string');
     if (!/^[URFDLB](2|')?$/.test(move)) throw new Error('Invalid robot move: ' + move);
 }
 

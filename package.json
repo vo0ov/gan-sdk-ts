@@ -1,6 +1,6 @@
 {
     "name": "gan-sdk",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "TypeScript SDK for GAN smart cubes, robots and timers",
     "type": "module",
     "main": "./dist/index.js",
@@ -53,7 +53,7 @@
     },
     "scripts": {
         "check": "tsc --noEmit -p tsconfig.json",
-        "build": "tsc -p tsconfig.build.json",
+        "build": "node --input-type=module -e \"import { rmSync } from 'node:fs'; rmSync('dist', { recursive: true, force: true })\" && tsc -p tsconfig.build.json",
         "format": "prettier --write .",
         "format:check": "prettier --check .",
         "prepack": "npm run build",

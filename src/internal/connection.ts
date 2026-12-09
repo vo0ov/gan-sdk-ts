@@ -1,8 +1,4 @@
-export function abortError(): Error {
-    const error = new Error('Operation cancelled');
-    error.name = 'AbortError';
-    return error;
-}
+import { abortError } from './errors.js';
 
 export function withDeadline<T>(
     action: () => Promise<T>,

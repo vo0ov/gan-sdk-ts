@@ -36,15 +36,34 @@ jobs:
             - run: npm run test:coverage
             - run: npm run build
             - run: node --input-type=module -e "await import('./dist/index.js'); await import('./dist/cube/index.js'); await import('./dist/timer/index.js'); await import('./dist/robot/index.js'); await import('./dist/transport/web.js'); await import('./dist/transport/node.js')"
-            - run: npm pack --dry-run
+            - run: npm pack --dry-run --ignore-scripts
             - uses: actions/upload-artifact@v4
               if: always()
               with:
                   name: coverage-node-${{ matrix.node }}
                   path: coverage/
                   if-no-files-found: error
-            - run: npm pack --pack-destination "$RUNNER_TEMP"
-              if: matrix.node == 24
+            - run: npm pack --ignore-scripts --pack-destination "$RUNNER_TEMP"
+            - name: Smoke test installed npm archive
+              shell: bash
+              run: |
+                  set -euo pipefail
+                  smoke=$(mktemp -d)
+                  shopt -s nullglob
+                  archives=("$RUNNER_TEMP"/gan-sdk-*.tgz)
+                  [[ "${#archives[@]}" == 1 ]]
+                  npm install --prefix "$smoke" --ignore-scripts --no-audit --no-fund "${archives[0]}"
+                  cd "$smoke"
+                  node --input-type=module <<'JS'
+                  import assert from 'node:assert/strict';
+                  import * as sdk from 'gan-sdk';
+                  for (const name of [
+                      'GanCube3x3V1', 'GanCube3x3V2', 'GanCube3x3V3', 'GanCube3x3V4',
+                      'GanCube2x2V4', 'GanRobotV1', 'GanRobotV2', 'GanTimerV1', 'GanTimerV2',
+                  ]) assert.equal(typeof sdk[name], 'function', name);
+                  for (const path of ['cube', 'robot', 'timer', 'transport', 'transport/web', 'transport/node'])
+                      await import('gan-sdk/' + path);
+                  JS
             - uses: actions/upload-artifact@v4
               if: matrix.node == 24
               with:

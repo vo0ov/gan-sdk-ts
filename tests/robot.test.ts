@@ -544,6 +544,17 @@ describe('robot motion', () => {
         expect((await robot.execute('', {})).completed).toBe(true);
         expect(fake.write).not.toHaveBeenCalled();
     });
+    it('validates the entire algorithm before sending a packet even with non-string JS inputs', async () => {
+        const { robot, fake } = await ready();
+        const invalid = ['R'] as unknown as Move;
+        const algorithm = [...Array<Move>(36).fill('R'), invalid];
+        await expect(run(robot.execute(algorithm))).rejects.toThrow('Invalid robot move');
+        expect(fake.motionPackets).toHaveLength(0);
+        expect(robot.lastExecution).toBeNull();
+        await expect(robot.turn(Symbol('R') as unknown as Move)).rejects.toThrow(
+            'Invalid robot move',
+        );
+    });
     it('serializes packets, observes busy queue and waits past stale zero readings', async () => {
         const { robot, fake } = await ready();
         const states = vi.fn(),

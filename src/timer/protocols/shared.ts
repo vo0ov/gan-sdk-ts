@@ -1,4 +1,5 @@
-import { abortError, withDeadline } from '../../internal/connection.js';
+import { withDeadline } from '../../internal/connection.js';
+import { abortError } from '../../internal/errors.js';
 import { SerialQueue } from '../../internal/queue.js';
 import type { BleTransport } from '../../transport/transport.js';
 import type { Unsubscribe } from '../../types.js';

@@ -1,4 +1,5 @@
-import { abortError, delay, withDeadline } from '../internal/connection.js';
+import { delay, withDeadline } from '../internal/connection.js';
+import { abortError } from '../internal/errors.js';
 import { Signal } from '../internal/signal.js';
 import type { BleTransport } from '../transport/transport.js';
 import type { ConnectionState, Unsubscribe } from '../types.js';

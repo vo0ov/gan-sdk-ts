@@ -1,5 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { abortError, delay, withDeadline } from '../src/internal/connection.js';
+import { delay, withDeadline } from '../src/internal/connection.js';
+import { abortError } from '../src/internal/errors.js';
 
 afterEach(() => vi.useRealTimers());
 

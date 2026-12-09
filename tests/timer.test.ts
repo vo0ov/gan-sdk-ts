@@ -966,6 +966,18 @@ describe('timer session boundaries', () => {
         expect(spy).toHaveBeenCalledTimes(3);
         await timer.disconnect();
     });
+    it('does not rewind a running timer when its initial snapshot is delayed', async () => {
+        const { timer, transport } = fixture(1);
+        transport.response = (channel) => {
+            transport.emit(channel, packet(1, 3));
+            setTimeout(() => transport.emit(channel, packet(3, 1, 0, 0, 100, 0)), 500);
+        };
+        const connecting = timer.connect();
+        await vi.advanceTimersByTimeAsync(500);
+        await connecting;
+        expect(timer.elapsed).toBe(500);
+        await timer.disconnect();
+    });
     it('accepts a current reply while already running without generating a new start', async () => {
         const { timer, transport } = fixture();
         transport.response = (channel) => {
@@ -1168,6 +1180,32 @@ describe('explicit public timer generations', () => {
             expect(stops.mock.calls.flat()).toEqual([2387, 1017]);
             await timer.disconnect();
             expect(timer.elapsed).toBeNull();
+        },
+    );
+    it.each([GanTimerV1, GanTimerV2])(
+        'keeps running elapsed monotonic across delayed and wrapped duration updates',
+        async (Timer) => {
+            const transport = new Transport();
+            const timer = new Timer(transport);
+            const starts = vi.fn();
+            const stops = vi.fn();
+            timer.onStart(starts);
+            timer.onStop(stops);
+            await timer.connect();
+            transport.emit(EVENTS, packet(1, 3));
+            await vi.advanceTimersByTimeAsync(500);
+            transport.emit(EVENTS, packet(1, 3, 0, 0, 100, 0));
+            expect(timer.elapsed).toBe(500);
+            transport.emit(EVENTS, packet(1, 3, 0, 1, 0, 0));
+            expect(timer.elapsed).toBe(1000);
+            await vi.advanceTimersByTimeAsync(600000);
+            transport.emit(EVENTS, packet(1, 3, 0, 1, 0, 0));
+            expect(timer.elapsed).toBe(601000);
+            expect(starts).toHaveBeenCalledOnce();
+            transport.emit(EVENTS, packet(1, 4, 0, 1, 0, 0));
+            expect(timer.elapsed).toBe(1000);
+            expect(stops).toHaveBeenCalledExactlyOnceWith(1000);
+            await timer.disconnect();
         },
     );
     it('V1 never inspects FFF7, polls no battery, and exposes only basic timing', async () => {
