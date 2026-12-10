@@ -2,6 +2,7 @@
 <p align="center">Независимый TypeScript SDK для устройств GAN</p>
 <p align="center">
   <a href="https://www.npmjs.com/package/gan-sdk"><img alt="npm" src="https://img.shields.io/npm/v/gan-sdk?logo=npm"></a>
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-green.svg"></a>
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white">
   <img alt="Bluetooth LE" src="https://img.shields.io/badge/Bluetooth-LE-0082FC?logo=bluetooth&logoColor=white">
   <img alt="ESM" src="https://img.shields.io/badge/Module-ESM-F7DF1E">
@@ -110,10 +111,10 @@
 npm install gan-sdk
 ```
 
-Пакет использует ESM и TypeScript-декларации. Для Node.js требуется версия 22 или новее; для браузера — реализация Web Bluetooth либо собственный BLE-транспорт. Доступ к приватному репозиторию не требуется для установки опубликованного пакета.
+Пакет использует ESM и TypeScript-декларации. Для Node.js требуется версия 22 или новее; для браузера — реализация Web Bluetooth либо собственный BLE-транспорт.
 
 <details>
-<summary><b>📦 Сборка из исходников (для разработчиков с доступом к репозиторию)</b></summary>
+<summary><b>📦 Сборка из исходников</b></summary>
 
 Требуется Node.js 22 или новее.
 
@@ -557,7 +558,7 @@ CI выполняет проверки SDK на Node.js 22 и 24, сохраня
 
 ### Публикация в npm
 
-Пакет [gan-sdk](https://www.npmjs.com/package/gan-sdk) опубликован в публичном реестре npm. На момент обновления документации актуальная стабильная версия — **1.0.1** ([релиз](https://github.com/vo0ov/gan-sdk-ts/releases/tag/v1.0.1)). GitHub-репозиторий приватный; provenance отключён.
+Пакет [gan-sdk](https://www.npmjs.com/package/gan-sdk) опубликован в публичном реестре npm. На момент обновления документации актуальная стабильная версия — **1.0.1** ([релиз](https://github.com/vo0ov/gan-sdk-ts/releases/tag/v1.0.1)). Публикация выполняется без provenance.
 
 - Версия 1.0.0 была опубликована вручную. Для её исторического GitHub Release workflow сверяет контрольную сумму архива npm и его содержимое со сборкой CI, за исключением обновлённого README.md, без повторной публикации.
 - Версия 1.0.1 успешно опубликована 9 декабря 2026 года через Trusted Publishing (OIDC) после проверок на Node.js 22 и 24: [успешный запуск Release](https://github.com/vo0ov/gan-sdk-ts/actions/runs/48345697934). К релизу приложены проверенный npm-архив и SHA256SUMS.txt.
@@ -565,7 +566,7 @@ CI выполняет проверки SDK на Node.js 22 и 24, сохраня
 
 Для Trusted Publishing используется GitHub Actions, владелец vo0ov, репозиторий gan-sdk-ts, workflow release.yml, разрешение Allow npm publish, без Environment. Долгоживущий NPM_TOKEN не используется.
 
-Лицензия собственного кода — UNLICENSED. Общедоступная загрузка пакета не означает предоставления открытой лицензии. Публикация блокируется при отсутствии docs/third-party-notices.md.
+Текущие исходники распространяются по лицензии MIT. Уведомления о сторонних материалах должны сохраняться в npm-архиве. Уже опубликованные архивы и теги не изменяются.
 
 ### Следующие релизы
 
@@ -598,3 +599,9 @@ npm update gan-sdk
 Заимствованные материалы сохраняют исходные MIT-уведомления: [уведомления о сторонних материалах](docs/third-party-notices.md).
 
 </details>
+
+## ⚖️ Лицензия
+
+Собственный код и документация проекта распространяются по [лицензии MIT](LICENSE). Сторонние материалы сохраняют свои исходные лицензии и уведомления: [third-party-notices.md](docs/third-party-notices.md).
+
+GAN SDK — независимый проект, не аффилированный с производителем GAN.

@@ -77,7 +77,7 @@
         "speedcubing",
         "typescript"
     ],
-    "license": "UNLICENSED",
+    "license": "MIT",
     "devDependencies": {
         "@types/node": "^26.6.11",
         "@types/web-bluetooth": "0.0.22",
